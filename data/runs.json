@@ -5821,5 +5821,91 @@
       }
     ],
     "offline": false
+  },
+  {
+    "run_at": "2026-11-29T06:37:43+08:00",
+    "agent": "assessor",
+    "brief": "briefs/2026-11-29-assess.md",
+    "brief_checked": true,
+    "sources": {
+      "ok": 2,
+      "total": 3,
+      "failures": [
+        {
+          "name": "MESA ROYALTY TRUST/TX company facts",
+          "detail": "blocked_by_routine_network: data.sec.gov (the network proxy answered 403)"
+        }
+      ]
+    },
+    "counts": {
+      "to_assess": 3,
+      "checked": 3,
+      "rechecks": 2,
+      "confirmed": 2,
+      "mismatch": 0,
+      "cannot_check": 10
+    },
+    "companies": [
+      {
+        "cik": "313364",
+        "company": "MESA ROYALTY TRUST/TX",
+        "accession": "0001104659-26-130124",
+        "period_label": "November 2026 monthly distribution (the release names no quarter)",
+        "recheck": true,
+        "confirmed": 0,
+        "mismatch": 0,
+        "cannot_check": 4,
+        "claims_match": 0,
+        "claims_mismatch": 0,
+        "ratings": {
+          "S1": 5,
+          "S2": 5,
+          "S3": 4
+        }
+      },
+      {
+        "cik": "1901637",
+        "company": "USCB FINANCIAL HOLDINGS, INC.",
+        "accession": "0000927089-26-000198",
+        "period_label": "securities sale announced 25 November 2026 (the release names no results)",
+        "recheck": true,
+        "confirmed": 0,
+        "mismatch": 0,
+        "cannot_check": 4,
+        "claims_match": 0,
+        "claims_mismatch": 0,
+        "ratings": {
+          "S1": 5,
+          "S2": 5,
+          "S3": 4
+        }
+      },
+      {
+        "cik": "1333822",
+        "company": "SemiLEDs Corp",
+        "accession": "0001193125-26-479475",
+        "period_label": "quarter ended 31 August 2026",
+        "recheck": false,
+        "confirmed": 2,
+        "mismatch": 0,
+        "cannot_check": 2,
+        "claims_match": 3,
+        "claims_mismatch": 0,
+        "ratings": {
+          "S1": 5,
+          "S2": 5,
+          "S3": 5
+        }
+      }
+    ],
+    "headline": "Checked 3 extractions: 2 figures confirmed, 0 mismatches, 10 cannot check.",
+    "radar_check": {
+      "watch_run_at": "2026-11-29T06:08:07+08:00",
+      "watch_brief": "briefs/2026-11-29-watch.md",
+      "brief_says": 2,
+      "saved_for_run": 2,
+      "match": true
+    },
+    "offline": false
   }
 ]
