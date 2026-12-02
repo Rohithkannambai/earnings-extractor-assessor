@@ -1925,5 +1925,130 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/789933/000078993326000191/nacconovember2026investo.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/789933/000078993326000191/0000789933-26-000191-index.htm",
     "saved_at": "2026-12-02T06:07:50+08:00"
+  },
+  {
+    "cik": "1879403",
+    "company": "Stratum Holdings Corp.",
+    "accession": "0001213900-26-125205",
+    "release_date": "2026-12-01",
+    "period_end": "2026-09-30",
+    "period_label": "quarter ended 30 September 2026",
+    "figures": {
+      "revenue": {
+        "value": 12.3,
+        "unit": "USD millions",
+        "quote": "Revenue: Total revenue was $12.3 million, compared to $17.2 million in the third quarter of 2025"
+      },
+      "operating_income": {
+        "value": -1.8,
+        "unit": "USD millions",
+        "quote": "Loss from operations narrowed approximately 64% year-over-year to $1.8 million, compared to $5.0 million in the third quarter of 2025."
+      },
+      "net_income": {
+        "value": -2.8,
+        "unit": "USD millions",
+        "quote": "Narrowed Net Loss: Net loss improved approximately 49% year-over-year to $2.8 million, compared to $5.5 million in the prior-year period."
+      },
+      "diluted_eps": null
+    },
+    "guidance": null,
+    "management": [
+      {
+        "id": "M1",
+        "topic": "profit",
+        "claim": "The CEO says the operating loss fell by nearly two-thirds and operating expenses by more than half, despite lower revenue.",
+        "quote": "We reduced our operating loss by nearly two-thirds from a year ago, cut operating expenses by more than half and improved our gross margin, despite a decline in revenue."
+      },
+      {
+        "id": "M2",
+        "topic": "costs",
+        "claim": "The CEO says selling the legacy real estate businesses removes about $1.88 million of liabilities and about $1.5 million a month of costs and working-capital needs.",
+        "quote": "We have also completed the sale of our legacy real estate businesses, eliminating approximately $1.88 million in liabilities and an expected $1.5 million per month in operating costs and working-capital needs."
+      },
+      {
+        "id": "M3",
+        "topic": "outlook",
+        "claim": "The CEO says the company aims to become profitable in 2027.",
+        "quote": "Our goal is to position Stratum to achieve profitability in 2027 and create long-term shareholder value."
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO speaks of meaningful progress and a leaner structure, and notes only in passing the decline in revenue."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1879403-0001213900-26-125205.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1879403/000121390026125205/ea031402001ex99-1.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1879403/000121390026125205/0001213900-26-125205-index.htm",
+    "saved_at": "2026-12-03T06:08:26+08:00"
+  },
+  {
+    "cik": "1967649",
+    "company": "Vestis Corp",
+    "accession": "0001628280-26-076329",
+    "release_date": "2026-12-01",
+    "period_end": "2026-10-02",
+    "period_label": "quarter ended 2 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 661.816,
+        "unit": "USD millions",
+        "quote": "Revenue | $ | 661,816"
+      },
+      "operating_income": {
+        "value": 44.552,
+        "unit": "USD millions",
+        "quote": "Operating Income | 44,552"
+      },
+      "net_income": {
+        "value": 15.673,
+        "unit": "USD millions",
+        "quote": "Net (Loss) Income | $ | 15,673"
+      },
+      "diluted_eps": {
+        "value": 0.12,
+        "unit": "USD per share",
+        "quote": "Diluted | $ | 0.12"
+      }
+    },
+    "guidance": {
+      "text": "Vestis expects revenue growth for fiscal 2027 of between flat and 3%.",
+      "quote": "The Company expects fiscal 2027 revenue growth to be in a range of flat to 3%, reflecting the benefit of commercial investments in the business."
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The CEO says fourth-quarter revenue grew on a comparable week basis, the first quarter of revenue growth in more than two years.",
+        "quote": "Importantly, fourth quarter revenue grew year-over-year on a comparable week basis, our first quarter of revenue growth in more than two years."
+      },
+      {
+        "id": "M2",
+        "topic": "profit",
+        "claim": "The CEO says cost and pricing actions delivered Adjusted EBITDA growth of 22% for fiscal 2026.",
+        "quote": "Together, these actions delivered Adjusted EBITDA* growth of 22% for fiscal 2026."
+      },
+      {
+        "id": "M3",
+        "topic": "margins",
+        "claim": "The CEO says fiscal 2026 progress lays the foundation for further margin expansion in fiscal 2027.",
+        "quote": "The progress our team made in fiscal 2026 establishes the foundation for continued margin expansion in fiscal 2027."
+      },
+      {
+        "id": "M4",
+        "topic": "other",
+        "claim": "The CFO says the company used free cash flow to repay $111 million of debt in fiscal 2026.",
+        "quote": "During fiscal 2026, we leveraged strong Free Cash Flow* to repay $111 million of debt."
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO and CFO describe disciplined execution, a return to revenue growth and continued margin expansion, and name no headwind."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1967649-0001628280-26-076329.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1967649/000162828026076329/vstsq4fy26earningsrelease-.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1967649/000162828026076329/0001628280-26-076329-index.htm",
+    "saved_at": "2026-12-03T06:08:26+08:00"
   }
 ]
