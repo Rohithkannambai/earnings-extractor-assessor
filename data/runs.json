@@ -6408,5 +6408,125 @@
       }
     ],
     "offline": false
+  },
+  {
+    "run_at": "2026-12-03T06:38:07+08:00",
+    "agent": "assessor",
+    "brief": "briefs/2026-12-03-assess.md",
+    "brief_checked": true,
+    "sources": {
+      "ok": 4,
+      "total": 5,
+      "failures": [
+        {
+          "name": "MESA ROYALTY TRUST/TX company facts",
+          "detail": "blocked_by_routine_network: data.sec.gov (the network proxy answered 403)"
+        }
+      ]
+    },
+    "counts": {
+      "to_assess": 5,
+      "checked": 5,
+      "rechecks": 3,
+      "confirmed": 4,
+      "mismatch": 1,
+      "cannot_check": 15
+    },
+    "companies": [
+      {
+        "cik": "313364",
+        "company": "MESA ROYALTY TRUST/TX",
+        "accession": "0001104659-26-130124",
+        "period_label": "November 2026 monthly distribution (the release names no quarter)",
+        "recheck": true,
+        "confirmed": 0,
+        "mismatch": 0,
+        "cannot_check": 4,
+        "claims_match": 0,
+        "claims_mismatch": 0,
+        "ratings": {
+          "S1": 5,
+          "S2": 5,
+          "S3": 4
+        }
+      },
+      {
+        "cik": "1901637",
+        "company": "USCB FINANCIAL HOLDINGS, INC.",
+        "accession": "0000927089-26-000198",
+        "period_label": "securities sale announced 25 November 2026 (the release names no results)",
+        "recheck": true,
+        "confirmed": 0,
+        "mismatch": 0,
+        "cannot_check": 4,
+        "claims_match": 0,
+        "claims_mismatch": 0,
+        "ratings": {
+          "S1": 5,
+          "S2": 5,
+          "S3": 4
+        }
+      },
+      {
+        "cik": "1787297",
+        "company": "Remix Therapeutics, Inc.",
+        "accession": "0001193125-26-482130",
+        "period_label": "merger closing announced 24 November 2026 (the release names no results)",
+        "recheck": true,
+        "confirmed": 0,
+        "mismatch": 0,
+        "cannot_check": 4,
+        "claims_match": 0,
+        "claims_mismatch": 0,
+        "ratings": {
+          "S1": 5,
+          "S2": 5,
+          "S3": 4
+        }
+      },
+      {
+        "cik": "1879403",
+        "company": "Stratum Holdings Corp.",
+        "accession": "0001213900-26-125205",
+        "period_label": "quarter ended 30 September 2026",
+        "recheck": false,
+        "confirmed": 1,
+        "mismatch": 1,
+        "cannot_check": 2,
+        "claims_match": 1,
+        "claims_mismatch": 1,
+        "ratings": {
+          "S1": 4,
+          "S2": 5,
+          "S3": 4
+        }
+      },
+      {
+        "cik": "1967649",
+        "company": "Vestis Corp",
+        "accession": "0001628280-26-076329",
+        "period_label": "quarter ended 2 October 2026",
+        "recheck": false,
+        "confirmed": 3,
+        "mismatch": 0,
+        "cannot_check": 1,
+        "claims_match": 4,
+        "claims_mismatch": 0,
+        "ratings": {
+          "S1": 5,
+          "S2": 5,
+          "S3": 5
+        }
+      }
+    ],
+    "headline": "Checked 5 extractions: 4 figures confirmed, 1 mismatch, 15 cannot check.",
+    "radar_check": {
+      "watch_run_at": "2026-12-03T06:08:26+08:00",
+      "watch_brief": "briefs/2026-12-03-watch.md",
+      "brief_says": 26,
+      "saved_for_run": 26,
+      "match": true
+    },
+    "offline": false
   }
 ]
