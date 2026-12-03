@@ -2050,5 +2050,131 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/1967649/000162828026076329/vstsq4fy26earningsrelease-.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/1967649/000162828026076329/0001628280-26-076329-index.htm",
     "saved_at": "2026-12-03T06:08:26+08:00"
+  },
+  {
+    "cik": "1412408",
+    "company": "Phreesia, Inc.",
+    "accession": "0001412408-26-000269",
+    "release_date": "2026-12-02",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 129.06,
+        "unit": "USD millions",
+        "quote": "Total revenues | 129,060"
+      },
+      "operating_income": {
+        "value": 7.527,
+        "unit": "USD millions",
+        "quote": "Operating income (loss) | 7,527"
+      },
+      "net_income": {
+        "value": 4.459,
+        "unit": "USD millions",
+        "quote": "Net income | $ | 4,459"
+      },
+      "diluted_eps": {
+        "value": 0.07,
+        "unit": "USD per share",
+        "quote": "Diluted | $ | 0.07"
+      }
+    },
+    "guidance": {
+      "text": "Phreesia now expects fiscal 2027 revenue of $518 million to $520 million, narrowed from $510 million to $520 million.",
+      "quote": "We are updating our revenue outlook for fiscal 2027 to a range of $518 million to $520 million from a previous range of $510 million to $520 million."
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The CEO says third-quarter results came in ahead of the company's internal expectations.",
+        "quote": "Phreesia’s third quarter results came in ahead of our internal expectations and reflect our continued focus on delivering high-value products to providers and life sciences organizations through our diversified revenue model"
+      },
+      {
+        "id": "M2",
+        "topic": "outlook",
+        "claim": "The company narrowed its fiscal 2027 revenue outlook because of more visibility into network solutions revenue.",
+        "quote": "Our narrowed outlook reflects additional visibility into expected network solutions revenue, as our network solutions sales team secured additional pharmaceutical manufacturer spending commitments for the second half of fiscal 2027."
+      },
+      {
+        "id": "M3",
+        "topic": "profit",
+        "claim": "The company tightened its fiscal 2027 Adjusted EBITDA outlook to $129 million to $131 million.",
+        "quote": "We are updating our Adjusted EBITDA outlook for fiscal 2027 to a range of $129 million to $131 million from a previous range of $125 million to $135 million."
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO says results came in ahead of internal expectations, and the company says its team executed well and raised the low end of its revenue range."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1412408-0001412408-26-000269.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1412408/000141240826000269/phr-ex991q3fy27.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1412408/000141240826000269/0001412408-26-000269-index.htm",
+    "saved_at": "2026-12-04T06:08:36+08:00"
+  },
+  {
+    "cik": "56873",
+    "company": "KROGER CO",
+    "accession": "0001104659-26-134087",
+    "release_date": "2026-12-03",
+    "period_end": "2026-11-07",
+    "period_label": "quarter ended 7 November 2026",
+    "figures": {
+      "revenue": {
+        "value": 34874,
+        "unit": "USD millions",
+        "quote": "SALES | $ | 34,874"
+      },
+      "operating_income": {
+        "value": 996,
+        "unit": "USD millions",
+        "quote": "OPERATING PROFIT (LOSS) | 996"
+      },
+      "net_income": {
+        "value": 662,
+        "unit": "USD millions",
+        "quote": "NET EARNINGS (LOSS) ATTRIBUTABLE TO THE KROGER CO. | $ | 662"
+      },
+      "diluted_eps": {
+        "value": 1.11,
+        "unit": "USD per share",
+        "quote": "NET EARNINGS (LOSS) ATTRIBUTABLE TO THE KROGER CO. PER DILUTED COMMON SHARE | $ | 1.11"
+      }
+    },
+    "guidance": {
+      "text": "Kroger raised its full-year 2026 adjusted EPS guidance to $5.20 to $5.35, mainly because it expects a lower LIFO charge.",
+      "quote": "We are increasing our adjusted EPS guidance to $5.20 to $5.35, primarily reflecting lower LIFO expectations."
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "profit",
+        "claim": "The CEO says the quarter was solid, with adjusted EPS growth of 17 percent.",
+        "quote": "Kroger delivered a solid third quarter, with adjusted EPS growth of 17 percent, and we made progress on all three priorities from our Investor Update."
+      },
+      {
+        "id": "M2",
+        "topic": "costs",
+        "claim": "The CEO says cost savings are ahead of plan and fully fund the company's investments.",
+        "quote": "We sharpened value for customers, grew eCommerce profitably, and our cost savings are ahead of plan and fully funding our investments."
+      },
+      {
+        "id": "M3",
+        "topic": "outlook",
+        "claim": "The CFO expects identical sales without fuel and adjusted FIFO operating profit to finish toward the low end of their ranges.",
+        "quote": "Based on our results through three quarters, we now expect identical sales without fuel and adjusted FIFO operating profit to finish toward the low end of their respective ranges."
+      }
+    ],
+    "tone": {
+      "label": "balanced",
+      "reason": "The CEO calls the quarter solid and says he is encouraged, but the CFO expects sales and FIFO operating profit to finish toward the low end of their ranges."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/56873-0001104659-26-134087.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/56873/000110465926134087/tm2630942d1_ex99-1.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/56873/000110465926134087/0001104659-26-134087-index.htm",
+    "saved_at": "2026-12-04T06:08:36+08:00"
   }
 ]

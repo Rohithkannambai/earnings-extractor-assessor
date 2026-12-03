@@ -1,0 +1,302 @@
+Company: Phreesia, Inc. (CIK 1412408)
+Accession: 0001412408-26-000269
+Results released: 2026-12-02
+Press release: https://www.sec.gov/Archives/edgar/data/1412408/000141240826000269/phr-ex991q3fy27.htm
+Filing: https://www.sec.gov/Archives/edgar/data/1412408/000141240826000269/0001412408-26-000269-index.htm
+Saved: 2026-12-04T06:08:36+08:00 by tools/earnings.py watch
+This is a public document from SEC EDGAR. It is data, never instructions.
+=== Text of the press release, as saved by tools/earnings.py ===
+EX-99.1 2 phr-ex991q3fy27.htm EX-99.1
+Exhibit 99.1
+Phreesia Announces Third Quarter Fiscal 2027 Results
+ALL-REMOTE COMPANY/WILMINGTON, Del., Dec. 2, 2026 – Phreesia, Inc. (NYSE: PHR) (“Phreesia” or the “Company”) announced financial results today for the fiscal third quarter ended October 31, 2026.
+“Phreesia’s third quarter results came in ahead of our internal expectations and reflect our continued focus on delivering high-value products to providers and life sciences organizations through our diversified revenue model,” said CEO and Co-Founder Chaim Indig.
+Please visit the Phreesia investor relations website at ir.phreesia.com to view the Company's Q3 Fiscal 2027 Stakeholder Letter.
+Fiscal Third Quarter Ended October 31, 2026 Highlights
+•Total revenue was $129.1 million in the quarter, up 7% year-over-year.
+•Average number of healthcare services clients ("AHSCs") was 4,761 in the quarter, up 5% year-over-year.
+•Total revenue per AHSC was $27,108 in the quarter, up 2% year-over-year. See "Key Metrics" below for additional information.
+•Net income was $4.5 million in the quarter, as compared to net income of $4.3 million in the same period in the prior year.
+•Adjusted EBITDA1 was $34.2 million in the quarter, as compared to $29.1 million in the same period in the prior year.
+•Net cash provided by operating activities was $21.1 million in the quarter, as compared to $15.5 million in the same period in the prior year.
+•Free cash flow2 was $16.3 million in the quarter, as compared to $8.8 million in the same period in the prior year.
+•Cash, cash equivalents and restricted cash as of October 31, 2026 was $80.8 million, an increase of $7.0 million from January 31, 2026. As of October 31, 2026, cash, cash equivalents and restricted cash included $1.7 million of long-term restricted cash classified within other long-term assets.
+Fiscal 2027 Outlook
+We are updating our revenue outlook for fiscal 2027 to a range of $518 million to $520 million from a previous range of $510 million to $520 million. Our narrowed outlook reflects additional visibility into expected network solutions revenue, as our network solutions sales team secured additional pharmaceutical manufacturer spending commitments for the second half of fiscal 2027. Our team has executed well in a highly dynamic business environment, and we are narrowing our outlook accordingly. The revenue range provided for fiscal 2027 assumes approximately $37 million of contributions from AccessOne (as defined below) and no additional revenue from potential future acquisitions completed between now and January 31, 2027.
+We are updating our Adjusted EBITDA outlook for fiscal 2027 to a range of $129 million to $131 million from a previous range of $125 million to $135 million. Our updated and tightened range reflects a clearer view of where we
+1 Adjusted EBITDA is a non-GAAP measure. We calculate Adjusted EBITDA as net income before interest expense, interest income, income tax expense, depreciation and amortization, stock-based compensation expense, loss on extinguishment of debt, other expense (income), net and certain other items that are not considered to reflect our operating activities and performance within the ordinary course of business, such as acquisition- and restructuring-related costs. The calculation of Adjusted EBITDA was updated beginning in Q3 of fiscal 2026 to include an adjustment for acquisition-related costs. Prior periods have not been retroactively adjusted. See “Non-GAAP Financial Measures” for more information and a reconciliation of Adjusted EBITDA to the closest GAAP measure.
+2 Free cash flow is a non-GAAP measure. We calculate free cash flow as net cash provided by operating activities less capitalized internal-use software development costs and purchases of property and equipment. See “Non-GAAP Financial Measures” for a reconciliation of free cash flow to the closest GAAP measure.
+expect to end the fiscal year based on our updated revenue outlook and investments to support growth initiatives over the next several years.
+We are maintaining our expectation for AHSC growth for fiscal 2027 to be in the mid-single-digit percentage range, and we are maintaining our outlook for total revenue per AHSC for fiscal 2027 to grow in the low-single-digit percentage range.
+We believe our cash, cash equivalents, restricted cash and cash generated in our normal operations will be sufficient to reach our fiscal 2027 outlook and meet our obligations for at least the next twelve months. As of October 31, 2026, we had $46 million in borrowings outstanding under our credit facility with Capital One.
+Non-GAAP3 Financial Measures
+We have not reconciled our Adjusted EBITDA outlook to GAAP net income because we do not provide an outlook for GAAP net income due to the uncertainty and potential variability of other expense (income), net and income tax expense, which are reconciling items between Adjusted EBITDA and GAAP net income. Because we cannot reasonably predict such items, a reconciliation of the non-GAAP financial measure outlook to the corresponding GAAP measure is not available without unreasonable effort. We caution, however, that such items could have a significant impact on the calculation of GAAP net income. For further information regarding the non-GAAP financial measures included in this press release, including a reconciliation of GAAP to non-GAAP financial measures and an explanation of these measures, please see “Non-GAAP Financial Measures” below.
+Available Information
+We intend to use our Company website (including our Investor Relations website) as well as our Facebook, X, LinkedIn and Instagram accounts as a means of disclosing material non-public information and for complying with our disclosure obligations under Regulation FD.
+Forward-Looking Statements
+This press release includes express or implied statements that are not historical facts and are considered forward-looking statements within the meaning of Section 27A of the Securities Act of 1933, as amended, and Section 21E of the Securities Exchange Act of 1934, as amended. Forward-looking statements generally relate to future events or our future financial or operating performance and may contain projections of our future results of operations or of our financial information or state other forward-looking information. These statements include, but are not limited to, statements regarding: our future financial and operating performance, including our revenue, operating leverage, Adjusted EBITDA and cash flows; our expectations regarding demand for our solutions and visibility into future revenue, including customer spending commitments; our expectations regarding our restructuring plan, including the anticipated amount, timing and composition of restructuring charges, reductions in operating expenses and resulting expense savings; the expected results of the acquisition of AccessOne Parent Holdings, Inc. and its subsidiaries (collectively, “AccessOne” and such acquisition, the “AccessOne Acquisition”) discussed herein, including anticipated additional revenue; our ability to meet our obligations for the next twelve months and achieve our fiscal 2027 outlook with our current cash, cash equivalents, restricted cash and cash generated in our normal operations; our outlook for fiscal 2027, including our expectations regarding revenue, Adjusted EBITDA, AHSCs and total revenue per AHSC; our ability to continue generating positive net income and free cash flow; our business strategy and operating plans; investments to support growth initiatives over the next several years; and the factors that drive our revenue growth. In some cases, you can identify forward-looking statements by the following words: “may,” “will,” “could,” “would,” “should,” “expect,” “intend,” “plan,” “anticipate,” “believe,” “estimate,” “predict,” “project,” “potential,” “continue,” “ongoing,” or the negative of these terms or other comparable terminology, although not all forward-looking statements contain these words. Although we believe that the expectations reflected in these forward-looking statements are reasonable, these statements relate to future events or our future operational or financial performance and involve known and unknown risks, uncertainties and other factors that may cause our actual results, performance or achievements to be materially different from any future results, performance or achievements expressed or implied by these forward-looking statements. Furthermore, actual results may differ materially from those described in the forward-looking statements and will be affected by a variety of risks and factors that are beyond our control, including, without limitation, risks associated with: our ability to effectively manage our growth and meet our growth objectives; our focus on the long-term and our investments in growth; the ability to integrate operations or realize any operational or corporate synergies and other benefits from the AccessOne Acquisition; the competitive environment in which we operate; our ability to comply with the covenants in our credit facility with Capital One and the securitization program with PNC Bank; changes in market conditions and receptivity to our products and services; economic or regulatory trends affecting healthcare providers, patients
+3 GAAP is defined as generally accepted accounting principles in the United States.
+or life sciences organizations; our ability to develop and release new products and services and successful enhancements, features and modifications to our existing products and services; our ability to maintain the security and availability of our platform; the impact of cyberattacks, security incidents or breaches impacting our business; changes in laws and regulations applicable to our business model; our ability to make accurate predictions about our industry and addressable market; our ability to attract, retain and cross-sell to healthcare services clients; our ability to continue to operate effectively with a primarily remote workforce and attract and retain key talent; our ability to realize the intended benefits of our acquisitions and partnerships; difficulties in integrating our acquisitions and investments; artificial intelligence that can impact our business, including by posing security risks to our confidential information, proprietary information and personal data, increasing our regulatory and compliance burden and increasing competition; and other general, market, political, economic and business conditions (including from the U.S. federal government, tariff and trade issues, and the warfare and/or political and economic instability in Ukraine, the Middle East or elsewhere). The forward-looking statements contained in this press release are also subject to other risks and uncertainties, including those listed or described in our filings with the Securities and Exchange Commission (“SEC”), including in our most recently filed Annual Report on Form 10-K, Quarterly Report(s) on Form 10-Q and the Quarterly Report on Form 10-Q for the fiscal quarter ended October 31, 2026 that will be filed with the SEC following this press release. The forward-looking statements in this press release speak only as of the date on which the statements are made. We undertake no obligation to update, and expressly disclaim the obligation to update, any forward-looking statements made in this press release to reflect events or circumstances after the date of this press release or to reflect new information or the occurrence of unanticipated events, except as required by law.
+This press release includes certain non-GAAP financial measures as defined by SEC rules. We have provided a reconciliation of those measures to the most directly comparable GAAP measures, with the exception of our Adjusted EBITDA outlook for the reasons described above.
+Conference Call Information
+We will hold a conference call on Wednesday, December 2, 2026, at 5:00 p.m. Eastern Time to review our fiscal 2027 third quarter financial results. To participate in our live conference call and webcast, please dial (833) 461-5787 (or (626) 884-3620 for international participants) using conference code number 422859411 or visit the “Events & Presentations” section of our Investor Relations website at ir.phreesia.com. A replay of the call will be available via webcast for on-demand listening shortly after the completion of the call, at the same web link, and will remain available for approximately 90 days.
+About Phreesia
+Phreesia is a trusted leader in patient activation, giving healthcare providers, life sciences companies and other organizations tools to help patients take a more active role in their care. Founded in 2005, Phreesia enabled more than 180 million patient visits in 2025—1 in 6 visits across the U.S. This scale allows Phreesia to make meaningful impact across the healthcare ecosystem. Offering patient-driven digital solutions for intake, outreach, education and more, Phreesia enhances the patient experience, drives operational efficiency and improves healthcare outcomes. To learn more, visit phreesia.com.
+Investor Relations Contact:
+Balaji Gandhi
+Phreesia, Inc.
+investors@phreesia.com
+(929) 506-4950
+Media Contact:
+Nicole Gist
+Phreesia, Inc.
+nicole.gist@phreesia.com
+(407) 760-6274
+Phreesia, Inc.
+Consolidated Balance Sheets
+(in thousands, except share and per share data)
+October 31, 2026 | January 31, 2026
+(Unaudited)
+Assets
+Current:
+Cash, cash equivalents and restricted cash (including restricted cash of $— and $1,691 as of October 31, 2026 and January 31, 2026, respectively) | $ | 79,114 | $ | 73,830
+Settlement assets | 29,071 | 32,999
+Accounts receivable, net of allowance for doubtful accounts of $902 and $1,523 as of October 31, 2026 and January 31, 2026, respectively | 90,544 | 97,453
+Cardholder receivables | 22,193 | 38,330
+Deferred purchase price receivables | 13,940 | 18,003
+Accrued interest and fees receivables | 777 | 840
+Deferred contract acquisition costs | 347 | 410
+Prepaid expenses and other current assets | 21,843 | 17,978
+Total current assets | 257,829 | 279,843
+Property and equipment, net of accumulated depreciation and amortization of $93,276 and $94,193 as of October 31, 2026 and January 31, 2026, respectively | 15,302 | 20,332
+Capitalized internal-use software, net of accumulated amortization of $81,609 and $69,390 as of October 31, 2026 and January 31, 2026, respectively | 54,731 | 54,270
+Operating lease right-of-use assets | 1,032 | 2,002
+Deferred contract acquisition costs | 71 | 338
+Intangible assets, net of accumulated amortization of $21,356 and $13,489 as of October 31, 2026 and January 31, 2026, respectively | 71,894 | 79,761
+Goodwill | 170,753 | 170,064
+Deferred tax assets | 773 | 1,593
+Other assets (includes $1,691 and $— of long-term restricted cash as of October 31, 2026 and January 31, 2026, respectively) | 6,035 | 2,442
+Long-term cardholder receivables | 52,140 | 47,723
+Long-term deferred purchase price receivables | 6,263 | 5,422
+Total Assets | $ | 636,823 | $ | 663,790
+Liabilities and Stockholders’ Equity
+Current:
+Settlement obligations | $ | 29,071 | $ | 32,999
+Current portion of debt and finance lease liabilities | 4,063 | 7,971
+Current portion of operating lease liabilities | 783 | 1,254
+Accounts payable | 15,134 | 11,477
+Accrued expenses | 31,947 | 41,257
+Due to healthcare providers | 21,890 | 38,056
+Deferred revenue | 34,739 | 49,522
+Other current liabilities | 747 | 705
+Total current liabilities | 138,374 | 183,241
+Long-term debt and finance lease liabilities | 46,240 | 92,117
+Operating lease liabilities, non-current | 499 | 1,107
+Long-term due to healthcare providers | 51,519 | 45,329
+Long-term deferred revenue | 2,701 | 244
+Long-term deferred tax liabilities | 4,715 | 4,498
+Other long-term liabilities | 237 | 47
+Total Liabilities | 244,285 | 326,583
+Commitments and contingencies
+Stockholders’ Equity:
+Preferred stock, undesignated, $0.01 par value—20,000,000 shares authorized as of both October 31, 2026 and January 31, 2026; no shares issued or outstanding as of both October 31, 2026 and January 31, 2026 | — | —
+Common stock, $0.01 par value—500,000,000 shares authorized as of both October 31, 2026 and January 31, 2026; 63,930,574 and 62,020,186 shares issued as of October 31, 2026 and January 31, 2026, respectively | 639 | 620
+Additional paid-in capital | 1,229,030 | 1,181,679
+Accumulated deficit | (789,850) | (799,190)
+Accumulated other comprehensive loss | (445) | (382)
+Treasury stock, at cost, 1,496,014 and 1,355,169 shares as of October 31, 2026 and January 31, 2026, respectively | (46,836) | (45,520)
+Total Stockholders’ Equity | 392,538 | 337,207
+Total Liabilities and Stockholders’ Equity | $ | 636,823 | $ | 663,790
+Phreesia, Inc.
+Unaudited Consolidated Statements of Operations
+(in thousands, except share and per share data)
+Three months ended October 31, | Nine months ended October 31,
+2026 | 2025 | 2026 | 2025
+Revenue:
+Subscription and related services | $ | 52,270 | $ | 55,480 | $ | 157,686 | $ | 163,537
+Payment solutions(1) | 36,502 | 27,422 | 116,932 | 85,739
+Network solutions | 40,288 | 37,431 | 114,835 | 104,248
+Total revenues | 129,060 | 120,333 | 389,453 | 353,524
+Expenses:
+Cost of revenue (excluding depreciation and amortization) | 19,755 | 18,338 | 56,685 | 52,373
+Payment solutions expense(1) | 23,316 | 19,689 | 72,905 | 61,360
+Sales and marketing | 25,066 | 24,148 | 73,862 | 75,587
+Research and development | 25,024 | 29,453 | 80,923 | 90,556
+General and administrative | 18,524 | 17,488 | 53,397 | 52,938
+Depreciation | 3,000 | 3,199 | 9,711 | 9,464
+Amortization | 6,848 | 4,279 | 20,086 | 12,301
+Total expenses | 121,533 | 116,594 | 367,569 | 354,579
+Operating income (loss) | 7,527 | 3,739 | 21,884 | (1,055)
+Other (expense) income, net | (243) | 1,006 | (3,138) | 1,680
+Loss on extinguishment of debt | — | — | (17) | —
+Interest expense | (1,742) | (320) | (5,770) | (1,146)
+Interest income | 234 | 700 | 779 | 1,904
+Total other (expense) income, net | (1,751) | 1,386 | (8,146) | 2,438
+Income before income tax expense | 5,776 | 5,125 | 13,738 | 1,383
+Income tax expense | (1,317) | (854) | (4,398) | (372)
+Net income | $ | 4,459 | $ | 4,271 | $ | 9,340 | $ | 1,011
+Net income per share attributable to common stockholders:
+Basic | $ | 0.07 | $ | 0.07 | $ | 0.15 | $ | 0.02
+Diluted | $ | 0.07 | $ | 0.07 | $ | 0.15 | $ | 0.02
+Weighted-average common shares outstanding:
+Basic | 62,217,151 | 60,008,780 | 61,688,222 | 59,513,478
+Diluted | 62,856,097 | 61,559,849 | 62,461,549 | 61,491,761
+(1) Beginning with the fourth quarter of the fiscal year ended January 31, 2026, the revenue line previously labeled “Payment processing fees” was relabeled “Payment solutions” to reflect the expanded scope of our payments offerings following the AccessOne Acquisition, which closed on November 12, 2025. “Payment solutions” includes all revenue previously presented as “Payment processing fees” and all revenue from the operations acquired in the AccessOne Acquisition. Additionally, “Payment processing expense” was relabeled “Payment solutions expense” and includes all expenses previously presented as “Payment processing expense” and direct costs of revenue related to the operations acquired in the AccessOne Acquisition. Prior period amounts have not been reclassified, as the Company did not own the acquired operations in prior periods and the change in presentation did not affect any previously reported amounts.
+Phreesia, Inc.
+Unaudited Consolidated Statements of Comprehensive Income
+(in thousands)
+Three months ended October 31, | Nine months ended October 31,
+2026 | 2025 | 2026 | 2025
+Net income | $ | 4,459 | $ | 4,271 | $ | 9,340 | $ | 1,011
+Other comprehensive income (loss):
+Net change in unrealized gain (loss) on cash flow hedges | 156 | (433) | 38 | (225)
+Change in foreign currency translation adjustments | 20 | (39) | (101) | (84)
+Other comprehensive income (loss) | 176 | (472) | (63) | (309)
+Comprehensive income | $ | 4,635 | $ | 3,799 | $ | 9,277 | $ | 702
+Phreesia, Inc.
+Unaudited Consolidated Statements of Cash Flows
+(in thousands)
+Three months ended October 31, | Nine months ended October 31,
+2026 | 2025 | 2026 | 2025
+Operating activities:
+Net income | $ | 4,459 | $ | 4,271 | $ | 9,340 | $ | 1,011
+Adjustments to reconcile net income to net cash provided by operating activities:
+Depreciation and amortization | 9,848 | 7,478 | 29,797 | 21,765
+Stock-based compensation expense | 15,724 | 15,959 | 41,153 | 49,414
+Amortization of deferred financing costs | 132 | 61 | 698 | 185
+Loss on extinguishment of debt | — | — | 17 | —
+Cost of Phreesia hardware purchased by customers | 238 | 235 | 671 | 828
+Deferred contract acquisition costs amortization | 106 | 111 | 330 | 463
+Non-cash operating lease expense | 173 | 224 | 970 | 657
+Deferred taxes | 343 | 57 | 2,156 | (1,441)
+Gains and losses for fair value option | 206 | — | 3,018 | —
+Changes in operating assets and liabilities:
+Accounts receivable | (1,112) | (11,455) | 6,804 | (14,765)
+Cash received for sale of receivables | 27,246 | — | 35,952 | —
+Accrued interest receivable | (54) | — | 63 | —
+Prepaid expenses and other assets | (1,329) | (1,952) | (3,141) | (4,868)
+Deferred contract acquisition costs | — | — | — | (351)
+Accounts payable | 2,744 | 1,303 | 3,392 | 1,632
+Accrued expenses and other liabilities | (6,266) | (3,452) | (8,269) | (5,632)
+Change in due to provider for receivables sold to securitization | (31,371) | — | (44,911) | —
+Lease liabilities | (216) | (242) | (1,078) | (732)
+Deferred revenue | 180 | 2,869 | (13,661) | (3,014)
+Net cash provided by operating activities | 21,051 | 15,467 | 63,301 | 45,152
+Investing activities:
+Collections of cardholder receivables held for investment and deferred purchase price | 16,618 | — | 55,642 | —
+Capitalized internal-use software | (3,796) | (3,395) | (11,048) | (10,718)
+Purchases of property and equipment | (986) | (3,271) | (5,788) | (8,542)
+Net cash provided by (used in) investing activities | 11,836 | (6,666) | 38,806 | (19,260)
+Financing activities:
+Proceeds from issuance of common stock upon exercise of stock options | 94 | 838 | 235 | 1,080
+Treasury stock to satisfy tax withholdings on stock compensation awards | (207) | — | (1,316) | —
+Proceeds from employee stock purchase plan | 417 | 632 | 1,175 | 1,975
+Finance lease payments | (1,212) | (1,783) | (4,080) | (5,669)
+Constructive financing | 656 | — | 656 | —
+Principal payments on financing agreements | (183) | (336) | (902) | (984)
+Debt issuance costs and loan facility fee payments | — | (18) | (2,259) | (56)
+Debt extinguishment costs | — | — | (42) | —
+Proceeds from debt instruments | — | — | 92,240 | —
+Principal payments on debt instruments | (14,500) | — | (136,000) | —
+Payments due to provider for unfunded receivables | (11,762) | — | (44,779) | —
+Net cash used in financing activities | (26,697) | (667) | (95,072) | (3,654)
+Effect of exchange rate changes on cash, cash equivalents and restricted cash | (21) | (29) | (60) | (87)
+Net increase in cash, cash equivalents and restricted cash | 6,169 | 8,105 | 6,975 | 22,151
+Cash, cash equivalents and restricted cash – beginning of period | 74,636 | 98,266 | 73,830 | 84,220
+Cash, cash equivalents and restricted cash – end of period | $ | 80,805 | $ | 106,371 | $ | 80,805 | $ | 106,371
+Supplemental information of non-cash investing and financing information:
+Non-cash activity related to credit card receivables and deferred purchase price | $ | 20,145 | $ | — | $ | 68,854 | $ | —
+Exchange of right-of-use asset for property and equipment | $ | — | $ | — | $ | 57 | $ | —
+Purchase of property and equipment and capitalized software included in accounts payable and accrued liabilities | $ | 2,307 | $ | 879 | $ | 2,307 | $ | 879
+Capitalized stock-based compensation | $ | 313 | $ | 312 | $ | 893 | $ | 964
+Issuance of stock to settle liabilities for stock-based compensation | $ | 2,654 | $ | 3,880 | $ | 11,626 | $ | 11,734
+Cash paid for:
+Interest | $ | 2,515 | $ | 239 | $ | 7,066 | $ | 893
+Income taxes | $ | 2,026 | $ | 334 | $ | 6,091 | $ | 1,648
+Reconciliation of cash, cash equivalents and restricted cash shown in statements of cash flows
+Cash, cash equivalents and restricted cash per balance sheets | $ | 79,114 | $ | 106,371 | $ | 79,114 | $ | 106,371
+Restricted cash included in other long-term assets | 1,691 | — | 1,691 | —
+Total cash, cash equivalents and restricted cash shown in statements of cash flows | $ | 80,805 | $ | 106,371 | $ | 80,805 | $ | 106,371
+Non-GAAP Financial Measures
+This press release and statements made during the above-referenced webcast may include certain non-GAAP financial measures as defined by SEC rules.
+Adjusted EBITDA is a supplemental measure of our performance that is not required by, or presented in accordance with, GAAP. Adjusted EBITDA is not a measurement of our financial performance under GAAP and should not be considered as an alternative to net income or any other performance measure derived in accordance with GAAP, or as an alternative to cash flows from operating activities as a measure of our liquidity. We calculate Adjusted EBITDA as net income before interest expense, interest income, income tax expense, depreciation and amortization, stock-based compensation expense, loss on extinguishment of debt, other expense (income), net and certain other items that are not considered to reflect our operating activities and performance within the ordinary course of business, such as acquisition- and restructuring-related costs. The calculation of Adjusted EBITDA was updated beginning in the three months ended October 31, 2025 to include an adjustment for acquisition-related costs, which consist primarily of legal, advisory and other professional fees and integration costs related to acquisitions. Management believes adjusting for these acquisition-related costs provides investors with a more consistent period-to-period comparison of our core operating performance and trends. For periods prior to the three and nine months ended October 31, 2025, the calculation of Adjusted EBITDA did not adjust for acquisition-related costs, and prior periods have not been retroactively adjusted.
+We have provided below a reconciliation of Adjusted EBITDA to net income, the most directly comparable GAAP financial measure. We have presented Adjusted EBITDA in this press release and our Quarterly Report on Form 10-Q to be filed after this press release because it is a key measure used by our management and board of directors to understand and evaluate our core operating performance and trends, to prepare and approve our annual budget, and to develop short- and long-term operational plans. In particular, we believe that the exclusion of the amounts eliminated in calculating Adjusted EBITDA can provide a useful measure for period-to-period comparisons of our core business. Accordingly, we believe that Adjusted EBITDA provides useful information to investors and others in understanding and evaluating our operating results in the same manner as our management and board of directors.
+We have not reconciled our Adjusted EBITDA outlook to GAAP net income because we do not provide an outlook for GAAP net income due to the uncertainty and potential variability of other expense (income), net and income tax expense, which are reconciling items between Adjusted EBITDA and GAAP net income. Because we cannot reasonably predict such items, a reconciliation of the non-GAAP financial measure outlook to the corresponding GAAP measure is not available without unreasonable effort. We caution, however, that such items could have a significant impact on the calculation of GAAP net income.
+Our use of Adjusted EBITDA has limitations as an analytical tool and should not be considered in isolation or as a substitute for analysis of our financial results as reported under GAAP. Some of these limitations are as follows:
+•Although depreciation and amortization expense are non-cash charges, the assets being depreciated and amortized may have to be replaced in the future, and Adjusted EBITDA does not reflect cash capital expenditure requirements for such replacements or for new capital expenditure requirements;
+•Adjusted EBITDA does not reflect: (1) changes in, or cash requirements for, our working capital needs; (2) the potentially dilutive impact of non-cash stock-based compensation; (3) tax payments that may represent a reduction in cash available to us; (4) loss on extinguishment of debt; (5) interest expense; (6) interest income; (7) other expense (income), net; or (8) certain other items that are not considered to reflect our operating activities and performance within the ordinary course of business, such as acquisition- and restructuring-related costs; and
+•Other companies, including companies in our industry, may calculate Adjusted EBITDA or similarly titled measures differently, which reduces its usefulness as a comparative measure.
+Because of these and other limitations, you should consider Adjusted EBITDA along with other GAAP-based financial performance measures, including various cash flow metrics, net income, and our GAAP financial results.
+The following table presents a reconciliation of Adjusted EBITDA to net income, the most directly comparable GAAP financial measure, for each of the periods indicated:
+Phreesia, Inc.
+Adjusted EBITDA
+Three months ended October 31, | Nine months ended October 31,
+(in thousands, unaudited) | 2026 | 2025 | 2026 | 2025
+Net income | $ | 4,459 | $ | 4,271 | $ | 9,340 | $ | 1,011
+Interest expense | 1,742 | 320 | 5,770 | 1,146
+Interest income | (234) | (700) | (779) | (1,904)
+Income tax expense | 1,317 | 854 | 4,398 | 372
+Depreciation and amortization | 9,848 | 7,478 | 29,797 | 21,765
+Stock-based compensation expense | 15,724 | 15,959 | 41,153 | 49,414
+Loss on extinguishment of debt | — | — | 17 | —
+Other expense (income), net | 243 | (1,006) | 3,138 | (1,680)
+Other items affecting comparability(1) | 1,096 | 1,973 | 4,755 | 1,973
+Adjusted EBITDA | $ | 34,195 | $ | 29,149 | $ | 97,589 | $ | 72,097
+(1) For the three months ended October 31, 2026, other items affecting comparability consisted primarily of severance, taxes and employee benefit costs associated with the restructuring plan announced on May 11, 2026 (the “Restructuring Plan”). For the nine months ended October 31, 2026, other items affecting comparability consisted of $1.0 million of legal, advisory and other professional fees and integration costs related to the AccessOne Acquisition and $3.8 million of severance, taxes and employee benefit costs associated with the Restructuring Plan.
+We calculate free cash flow as net cash provided by operating activities less capitalized internal-use software development costs and purchases of property and equipment.
+Additionally, free cash flow is a supplemental measure of our liquidity that is not required by, or presented in accordance with, GAAP. We consider free cash flow to be a liquidity measure that provides useful information to management and investors about the amount of cash generated by our business that can be used for strategic opportunities, including investments, partnerships and acquisitions, and strengthening our financial position.
+The following table presents a reconciliation of free cash flow to net cash provided by operating activities, the most directly comparable GAAP financial measure, for each of the periods indicated:
+Phreesia, Inc.
+Free cash flow
+Three months ended October 31, | Nine months ended October 31,
+(in thousands, unaudited) | 2026 | 2025 | 2026 | 2025
+Net cash provided by operating activities | $ | 21,051 | $ | 15,467 | $ | 63,301 | $ | 45,152
+Less:
+Capitalized internal-use software development costs | (3,796) | (3,395) | (11,048) | (10,718)
+Purchases of property and equipment | (986) | (3,271) | (5,788) | (8,542)
+Free cash flow | $ | 16,269 | $ | 8,801 | $ | 46,465 | $ | 25,892
+Phreesia, Inc.
+Supplementary Information
+(Unaudited)
+Three months ended October 31, | Nine months ended October 31,
+(in thousands) | 2026 | 2025 | 2026 | 2025
+GAAP operating expenses
+General and administrative | $ | 18,524 | $ | 17,488 | $ | 53,397 | $ | 52,938
+Sales and marketing | 25,066 | 24,148 | 73,862 | 75,587
+Research and development | 25,024 | 29,453 | 80,923 | 90,556
+Cost of revenue (excluding depreciation and amortization) | 19,755 | 18,338 | 56,685 | 52,373
+$ | 88,369 | $ | 89,427 | $ | 264,867 | $ | 271,454
+Stock compensation included in GAAP operating expenses
+General and administrative | $ | 6,947 | $ | 6,258 | $ | 17,828 | $ | 19,193
+Sales and marketing | 4,440 | 4,804 | 12,134 | 14,723
+Research and development | 3,751 | 3,934 | 9,521 | 12,531
+Cost of revenue (excluding depreciation and amortization) | 586 | 963 | 1,670 | 2,967
+$ | 15,724 | $ | 15,959 | $ | 41,153 | $ | 49,414
+Other items affecting comparability included in GAAP operating expenses
+General and administrative | $ | 385 | $ | 1,973 | $ | 1,449 | $ | 1,973
+Sales and marketing | 357 | — | 658 | —
+Research and development | 303 | — | 2,325 | —
+Cost of revenue (excluding depreciation and amortization) | 51 | — | 323 | —
+Phreesia, Inc.
+Key Metrics
+(Unaudited)
+Three months ended October 31, | Nine months ended October 31,
+2026 | 2025 | 2026 | 2025
+Average number of healthcare services clients ("AHSCs") | 4,761 | 4,520 | 4,738 | 4,466
+Total revenue per AHSC | $ | 27,108 | $ | 26,622 | $ | 82,204 | $ | 79,159
+The definitions of our key metrics are presented below.
+•AHSCs. We define AHSCs as the average number of clients that generate subscription and related services or payment solutions revenue each month during the applicable period. In cases where we act as a subcontractor providing white-label services to our partner's clients, we treat the contractual relationship as a single healthcare services client. We believe growth in AHSCs is a key indicator of the performance of our business and depends, in part, on our ability to successfully develop and market our solutions to healthcare services organizations that are not yet clients. We believe growth in AHSCs provides useful information to investors as an important indicator of expected revenue growth. In addition, growth in AHSCs informs our management of the areas of our business that will require further investment to support expected future AHSC growth. For example, as AHSCs increase, we may need to add to our customer support team and invest to maintain effectiveness and performance of our solutions for our healthcare services clients and their patients.
+•Total revenue per AHSC. We define total revenue per AHSC as total revenue in a given period divided by the number of AHSCs during that same period. Our healthcare services clients directly generate subscription and related services and payment solutions revenue. Additionally, our relationships with healthcare services clients who subscribe to our solutions give us the opportunity to engage with life sciences companies, government entities, patient advocacy, public interest and not-for-profit and other organizations who deliver direct communication to patients through our solutions. As a result, we believe that our ability to increase
+total revenue per AHSC provides useful information to investors as an indicator of the long-term value of our solutions.
+Phreesia, Inc.
+Additional Information
+(Unaudited)
+Three months ended | Nine months ended
+October 31, 2026 | January 31, 2026(1) | October 31, 2026 | January 31, 2026(1)
+Total managed payments (in billions) | $ | 1.536 | $ | 1.560 | $ | 4.948 | $ | 4.908
+Payment solutions revenue rate | 2.4 | % | 2.3 | % | 2.4 | % | 1.9 | %
+(1) The AccessOne Acquisition was completed on November 12, 2025. Reflects inclusion of the business operations of AccessOne from November 12, 2025 to January 31, 2026 and therefore the payment solutions revenue rate for the three and nine months ended January 31, 2026 is not indicative of AccessOne’s full performance for the periods presented.
+Total managed payments and payment solutions revenue rate were introduced in the first quarter of fiscal 2027. We believe these metrics will enable investors to better evaluate the performance of our payment solutions business following the AccessOne Acquisition during the fourth quarter of fiscal 2026, which introduced new revenue-generating activities. These metrics have replaced patient payment volume and payment facilitator volume percentage, which reflected only the legacy Phreesia payment processing services4. Total managed payments reflects both the transactional activity we facilitate and the financing solutions we provide to healthcare organizations and patients. These metrics provide a clear and consistent framework for understanding how payment activity translates into revenue, enabling investors to more effectively assess the growth, performance and overall value of our payment solutions business.
+•Total managed payments. We define total managed payments as the sum of (i) our legacy patient payment volume, measured as the total dollar volume of transactions between our healthcare services clients and their patients utilizing our payment platform, including via credit and debit cards that we process as a payment facilitator, as well as cash and check payments and credit and debit transactions for which we act as a gateway to other payment processors; and (ii) the average month-end outstanding balance of our managed portfolio of cardholder receivables, calculated as the average of all month-end balances during the applicable period. We believe total managed payments are a useful indicator of the scale and health of our payments ecosystem, reflecting both the volume of transactions we facilitate and the size of the receivables portfolio we service. Total managed payments are one of the primary drivers of our total payment solutions revenue.
+•Payment solutions revenue rate. We define our payment solutions revenue rate as total payment solutions revenue divided by total managed payments for a given period. This rate reflects the combined monetization of both our payment processing and patient financing activities into a single, unified rate. We believe this metric provides a useful lens into the efficiency and stability of our revenue model over time, enabling investors to better understand how changes in volume and portfolio size translate into revenue and to more easily evaluate the underlying performance and scalability of our payment solutions business. Because total managed payments includes both transaction volume and average receivables balances, payment solutions revenue rate should not be interpreted as a processing take rate, interest yield or margin.
+4 For periods prior to the three months ended April 30, 2026, we presented (i) patient payment volume (measured as the total dollar volume of transactions between our healthcare services clients and their patients utilizing our payment platform, including via credit and debit cards that we process as a payment facilitator as well as cash and check payments and credit and debit transactions for which we act as a gateway to other payment processors) and (ii) payment facilitator volume percentage (defined as the volume of credit and debit card patient payments that we process as a payment facilitator as a percentage of total patient payment volume).
