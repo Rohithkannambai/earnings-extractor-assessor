@@ -2176,5 +2176,115 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/56873/000110465926134087/tm2630942d1_ex99-1.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/56873/000110465926134087/0001104659-26-134087-index.htm",
     "saved_at": "2026-12-04T06:08:36+08:00"
+  },
+  {
+    "cik": "1642896",
+    "company": "Samsara Inc.",
+    "accession": "0001628280-26-077098",
+    "release_date": "2026-12-03",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 541.164,
+        "unit": "USD millions",
+        "quote": "Revenue | $ | 541,164"
+      },
+      "operating_income": {
+        "value": 45.183,
+        "unit": "USD millions",
+        "quote": "Income (loss) from operations | 45,183"
+      },
+      "net_income": {
+        "value": 53.81,
+        "unit": "USD millions",
+        "quote": "Net income (loss) | $ | 53,810"
+      },
+      "diluted_eps": {
+        "value": 0.09,
+        "unit": "USD per share",
+        "quote": "Net income (loss) per share, diluted | $ | 0.09"
+      }
+    },
+    "guidance": {
+      "text": "For the fourth quarter of fiscal 2027, Samsara expects total revenue of $547 million to $549 million, and $2.075 billion to $2.077 billion for the full year.",
+      "quote": "Total revenue | $547 million – $549 million | $2.075 billion – $2.077 billion"
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "Samsara reports third-quarter revenue of $541.2 million, up 30% year over year.",
+        "quote": "Q3 revenue of $541.2 million, representing 30% year-over-year growth in both actual and constant currency"
+      },
+      {
+        "id": "M2",
+        "topic": "revenue",
+        "claim": "The CEO says ARR has reached $2.3 billion, with a record 24 customers added above $1 million in ARR.",
+        "quote": "We’re at $2.3 billion in ARR, added a record 24 customers with more than $1 million in ARR, and grew Agent Studio usage 13x quarter over quarter."
+      },
+      {
+        "id": "M3",
+        "topic": "profit",
+        "claim": "The company says GAAP EPS of $0.09 marks its fifth consecutive quarter of GAAP profitability.",
+        "quote": "GAAP earnings per share of $0.09, representing the fifth consecutive quarter of GAAP profitability"
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO says the results reflect customers turning to Samsara, cites record large-customer additions and is excited to keep innovating."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1642896-0001628280-26-077098.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1642896/000162828026077098/samsaraepr-q32027.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1642896/000162828026077098/0001628280-26-077098-index.htm",
+    "saved_at": "2026-12-05T06:08:05+08:00"
+  },
+  {
+    "cik": "1506251",
+    "company": "Citius Pharmaceuticals, Inc.",
+    "accession": "0001213900-26-126487",
+    "release_date": "2026-12-03",
+    "period_end": "2026-11-30",
+    "period_label": "November 2026 unit sales update (the release gives no financial results)",
+    "figures": {
+      "revenue": null,
+      "operating_income": null,
+      "net_income": null,
+      "diluted_eps": null
+    },
+    "guidance": {
+      "text": "Citius Oncology expects to report complete fiscal fourth quarter and fiscal 2026 results in December 2026 with its Form 10-K.",
+      "quote": "Citius Oncology expects to report complete fiscal fourth quarter and fiscal year 2026 results in December 2026 with the filing of its Annual Report on Form 10-K."
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "Citius Oncology says U.S. wholesalers bought 576 LYMPHIR units in November, 50% more than the 384 units in October.",
+        "quote": "576 units in November 2026, the highest monthly total since the initial launch stocking period in December 2025 and a 50% increase over the 384 units purchased in October 2026"
+      },
+      {
+        "id": "M2",
+        "topic": "revenue",
+        "claim": "The CEO says unit sales in the fiscal first quarter so far already exceed the whole fiscal fourth quarter of 2026.",
+        "quote": "with one month remaining in our fiscal first quarter of 2027, unit sales have already surpassed the full fiscal fourth quarter of 2026"
+      },
+      {
+        "id": "M3",
+        "topic": "other",
+        "claim": "The CEO says rising orders reflect growing underlying demand for LYMPHIR.",
+        "quote": "For the second consecutive month this quarter, institutional vial orders and wholesaler purchases of LYMPHIR have risen, which we believe reflects growing underlying demand"
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO highlights rising orders and the best month since launch stocking, while the release notes monthly purchases can vary."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1506251-0001213900-26-126487.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1506251/000121390026126487/ea031442401ex99-1.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1506251/000121390026126487/0001213900-26-126487-index.htm",
+    "saved_at": "2026-12-05T06:08:05+08:00"
   }
 ]
