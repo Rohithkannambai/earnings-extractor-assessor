@@ -1,10 +1,10 @@
 {
-  "fetched_at": "2026-12-06T10:43:54+08:00",
+  "fetched_at": "2026-12-07T10:26:45+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
-    "start": "2026-12-04",
-    "end": "2026-12-05",
+    "start": "2026-12-05",
+    "end": "2026-12-06",
     "first_run": false,
     "note": null
   },
@@ -14,45 +14,45 @@
   "sources": [
     {
       "name": "Earnings radar, page 1",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-04&enddt=2026-12-05",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-05&enddt=2026-12-06",
       "ok": true,
-      "detail": "HTTP 200, 3 KB in 181 ms"
+      "detail": "HTTP 200, 1 KB in 106 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 154 ms"
+      "detail": "HTTP 200, 148 KB in 120 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 55 ms"
+      "detail": "HTTP 200, 156 KB in 64 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 88 ms"
+      "detail": "HTTP 200, 153 KB in 60 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 149 ms"
+      "detail": "HTTP 200, 3,175 KB in 133 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 170 ms"
+      "detail": "HTTP 200, 4,447 KB in 162 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 70 ms"
+      "detail": "HTTP 200, 2,745 KB in 153 ms"
     },
     {
       "name": "MESA ROYALTY TRUST/TX company facts",
@@ -64,31 +64,31 @@
       "name": "USCB FINANCIAL HOLDINGS, INC. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001901637.json",
       "ok": true,
-      "detail": "HTTP 200, 1,242 KB in 307 ms"
+      "detail": "HTTP 200, 1,242 KB in 80 ms"
     },
     {
       "name": "Remix Therapeutics, Inc. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001787297.json",
       "ok": true,
-      "detail": "HTTP 200, 920 KB in 165 ms"
+      "detail": "HTTP 200, 920 KB in 116 ms"
     },
     {
       "name": "KROGER CO company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000056873.json",
       "ok": true,
-      "detail": "HTTP 200, 3,806 KB in 203 ms"
+      "detail": "HTTP 200, 3,806 KB in 127 ms"
     },
     {
       "name": "Samsara Inc. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001642896.json",
       "ok": true,
-      "detail": "HTTP 200, 964 KB in 293 ms"
+      "detail": "HTTP 200, 964 KB in 78 ms"
     },
     {
       "name": "Citius Pharmaceuticals, Inc. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001506251.json",
       "ok": true,
-      "detail": "HTTP 200, 1,570 KB in 300 ms"
+      "detail": "HTTP 200, 1,570 KB in 421 ms"
     },
     {
       "name": "SABINE ROYALTY TRUST company facts",
