@@ -7421,5 +7421,163 @@
       }
     ],
     "offline": false
+  },
+  {
+    "run_at": "2026-12-08T06:37:48+08:00",
+    "agent": "assessor",
+    "brief": "briefs/2026-12-08-assess.md",
+    "brief_checked": true,
+    "sources": {
+      "ok": 5,
+      "total": 7,
+      "failures": [
+        {
+          "name": "MESA ROYALTY TRUST/TX company facts",
+          "detail": "blocked_by_routine_network: data.sec.gov (the network proxy answered 403)"
+        },
+        {
+          "name": "SABINE ROYALTY TRUST company facts",
+          "detail": "blocked_by_routine_network: data.sec.gov (the network proxy answered 403); not asked again in this run"
+        }
+      ]
+    },
+    "counts": {
+      "to_assess": 7,
+      "checked": 7,
+      "rechecks": 7,
+      "confirmed": 0,
+      "mismatch": 0,
+      "cannot_check": 28
+    },
+    "companies": [
+      {
+        "cik": "313364",
+        "company": "MESA ROYALTY TRUST/TX",
+        "accession": "0001104659-26-130124",
+        "period_label": "November 2026 monthly distribution (the release names no quarter)",
+        "recheck": true,
+        "confirmed": 0,
+        "mismatch": 0,
+        "cannot_check": 4,
+        "claims_match": 0,
+        "claims_mismatch": 0,
+        "ratings": {
+          "S1": 5,
+          "S2": 5,
+          "S3": 4
+        }
+      },
+      {
+        "cik": "1901637",
+        "company": "USCB FINANCIAL HOLDINGS, INC.",
+        "accession": "0000927089-26-000198",
+        "period_label": "securities sale announced 25 November 2026 (the release names no results)",
+        "recheck": true,
+        "confirmed": 0,
+        "mismatch": 0,
+        "cannot_check": 4,
+        "claims_match": 0,
+        "claims_mismatch": 0,
+        "ratings": {
+          "S1": 5,
+          "S2": 5,
+          "S3": 4
+        }
+      },
+      {
+        "cik": "1787297",
+        "company": "Remix Therapeutics, Inc.",
+        "accession": "0001193125-26-482130",
+        "period_label": "merger closing announced 24 November 2026 (the release names no results)",
+        "recheck": true,
+        "confirmed": 0,
+        "mismatch": 0,
+        "cannot_check": 4,
+        "claims_match": 0,
+        "claims_mismatch": 0,
+        "ratings": {
+          "S1": 5,
+          "S2": 5,
+          "S3": 4
+        }
+      },
+      {
+        "cik": "56873",
+        "company": "KROGER CO",
+        "accession": "0001104659-26-134087",
+        "period_label": "quarter ended 7 November 2026",
+        "recheck": true,
+        "confirmed": 0,
+        "mismatch": 0,
+        "cannot_check": 4,
+        "claims_match": 3,
+        "claims_mismatch": 0,
+        "ratings": {
+          "S1": 5,
+          "S2": 5,
+          "S3": 5
+        }
+      },
+      {
+        "cik": "1642896",
+        "company": "Samsara Inc.",
+        "accession": "0001628280-26-077098",
+        "period_label": "quarter ended 31 October 2026",
+        "recheck": true,
+        "confirmed": 0,
+        "mismatch": 0,
+        "cannot_check": 4,
+        "claims_match": 3,
+        "claims_mismatch": 0,
+        "ratings": {
+          "S1": 5,
+          "S2": 5,
+          "S3": 5
+        }
+      },
+      {
+        "cik": "1506251",
+        "company": "Citius Pharmaceuticals, Inc.",
+        "accession": "0001213900-26-126487",
+        "period_label": "November 2026 unit sales update (the release gives no financial results)",
+        "recheck": true,
+        "confirmed": 0,
+        "mismatch": 0,
+        "cannot_check": 4,
+        "claims_match": 3,
+        "claims_mismatch": 0,
+        "ratings": {
+          "S1": 5,
+          "S2": 5,
+          "S3": 4
+        }
+      },
+      {
+        "cik": "710752",
+        "company": "SABINE ROYALTY TRUST",
+        "accession": "0001193125-26-487939",
+        "period_label": "December 2026 monthly distribution (the release names no quarter)",
+        "recheck": true,
+        "confirmed": 0,
+        "mismatch": 0,
+        "cannot_check": 4,
+        "claims_match": 2,
+        "claims_mismatch": 0,
+        "ratings": {
+          "S1": 5,
+          "S2": 5,
+          "S3": 4
+        }
+      }
+    ],
+    "headline": "Checked 7 extractions: 0 figures confirmed, 0 mismatches, 28 cannot check.",
+    "radar_check": {
+      "watch_run_at": "2026-12-08T06:07:51+08:00",
+      "watch_brief": "briefs/2026-12-08-watch.md",
+      "brief_says": 0,
+      "saved_for_run": 0,
+      "match": true
+    },
+    "offline": false
   }
 ]
