@@ -2450,5 +2450,130 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/74046/000162828026077706/odcf27q1ex991-earningsrele.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/74046/000162828026077706/0001628280-26-077706-index.htm",
     "saved_at": "2026-12-09T06:07:37+08:00"
+  },
+  {
+    "cik": "730263",
+    "company": "THOR INDUSTRIES INC",
+    "accession": "0000730263-26-000038",
+    "release_date": "2026-12-08",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 2125.905,
+        "unit": "USD millions",
+        "quote": "Net sales | $ | 2,125,905"
+      },
+      "operating_income": null,
+      "net_income": {
+        "value": 1.44,
+        "unit": "USD millions",
+        "quote": "Net income attributable to THOR Industries, Inc. | $ | 1,440"
+      },
+      "diluted_eps": {
+        "value": 0.03,
+        "unit": "USD per share",
+        "quote": "Diluted | $ | 0.03 | $ | 0.41"
+      }
+    },
+    "guidance": {
+      "text": "For fiscal 2027, THOR expects consolidated net sales of $8.5 billion to $9.0 billion.",
+      "quote": "Consolidated net sales in the range of $8.5 billion to $9.0 billion"
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "outlook",
+        "claim": "The CEO says the retail RV market stayed under pressure in the quarter and expects sustained headwinds in the coming periods.",
+        "quote": "A difficult quarter was expected given the challenges facing our industry, and we anticipate sustained headwinds in the coming periods."
+      },
+      {
+        "id": "M2",
+        "topic": "margins",
+        "claim": "Management says net sales and gross profit margin were pressured by a difficult retail market and rising material costs.",
+        "quote": "Our consolidated net sales and gross profit margin were pressured in our fiscal 2027 first quarter due to continued difficulties in the retail market alongside rising material costs."
+      },
+      {
+        "id": "M3",
+        "topic": "costs",
+        "claim": "The CFO says selling, general and administrative costs fell 15.9%, faster than the 11.0% fall in net sales.",
+        "quote": "the $40.5 million, or 15.9%, decline compared to the prior-year period outpaced the 11.0% decrease in net sales over the same period"
+      },
+      {
+        "id": "M4",
+        "topic": "outlook",
+        "claim": "The COO says the company is being conservative in its full-year guidance because the retail environment weakened further.",
+        "quote": "In light of a challenged retail environment that has weakened further during our fiscal 2027 first quarter, we believe it is prudent to be conservative in our outlook and financial guidance for the full year fiscal 2027"
+      }
+    ],
+    "tone": {
+      "label": "cautious",
+      "reason": "Management calls the quarter difficult, expects sustained headwinds and describes its guidance as conservative."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/730263-0000730263-26-000038.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/730263/000073026326000038/thoq1fy27-earningsrelease.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/730263/000073026326000038/0000730263-26-000038-index.htm",
+    "saved_at": "2026-12-10T06:07:28+08:00"
+  },
+  {
+    "cik": "866787",
+    "company": "AUTOZONE INC",
+    "accession": "0001171843-26-007951",
+    "release_date": "2026-12-08",
+    "period_end": "2026-11-21",
+    "period_label": "quarter ended 21 November 2026",
+    "figures": {
+      "revenue": {
+        "value": 4961.535,
+        "unit": "USD millions",
+        "quote": "Net sales | $ | 4,961,535"
+      },
+      "operating_income": {
+        "value": 899.391,
+        "unit": "USD millions",
+        "quote": "Operating profit (EBIT) | 899,391"
+      },
+      "net_income": {
+        "value": 615.76,
+        "unit": "USD millions",
+        "quote": "Net income | $ | 615,760"
+      },
+      "diluted_eps": {
+        "value": 37.51,
+        "unit": "USD per share",
+        "quote": "Diluted | $ | 37.51"
+      }
+    },
+    "guidance": null,
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The CEO says both the Domestic and International businesses performed well and accelerated from last quarter.",
+        "quote": "Both our Domestic and International businesses performed well and accelerated from last quarter’s run rates, reflecting solid execution of our growth initiatives."
+      },
+      {
+        "id": "M2",
+        "topic": "revenue",
+        "claim": "The CEO says domestic do-it-yourself performance was stronger, with transaction counts up on last quarter.",
+        "quote": "We are especially pleased with the stronger domestic do-it-yourself performance, as transaction counts improved over last quarter."
+      },
+      {
+        "id": "M3",
+        "topic": "outlook",
+        "claim": "The CEO says the company opened 50 net new stores and plans about 350 more over the rest of the fiscal year.",
+        "quote": "We opened 50 net new stores globally this quarter and plan to open approximately 350 more over the remainder of the fiscal year."
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO describes strong sales growth, accelerating businesses and continued store openings, and mentions no headwind."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/866787-0001171843-26-007951.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/866787/000117184326007951/exh_991.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/866787/000117184326007951/0001171843-26-007951-index.htm",
+    "saved_at": "2026-12-10T06:07:28+08:00"
   }
 ]

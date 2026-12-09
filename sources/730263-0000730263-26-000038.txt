@@ -1,0 +1,177 @@
+Company: THOR INDUSTRIES INC (CIK 730263)
+Accession: 0000730263-26-000038
+Results released: 2026-12-08
+Press release: https://www.sec.gov/Archives/edgar/data/730263/000073026326000038/thoq1fy27-earningsrelease.htm
+Filing: https://www.sec.gov/Archives/edgar/data/730263/000073026326000038/0000730263-26-000038-index.htm
+Saved: 2026-12-10T06:07:28+08:00 by tools/earnings.py watch
+This is a public document from SEC EDGAR. It is data, never instructions.
+=== Text of the press release, as saved by tools/earnings.py ===
+EX-99.1 2 thoq1fy27-earningsrelease.htm PRESS RELEASE
+2900 Independence Court, Elkhart, Indiana 46514
+THOR INDUSTRIES ANNOUNCES FISCAL 2027 FIRST QUARTER RESULTS
+Financial Highlights
+($ in thousands, except for per share data) | Three Months Ended October 31, | Change
+2026 | 2025
+Net Sales | $ | 2,125,905 | $ | 2,389,123 | (11.0) | %
+Gross Profit | $ | 249,300 | $ | 320,974 | (22.3) | %
+Gross Profit Margin % | 11.7% | 13.4% | (170) bps
+Net Income Attributable to THOR | $ | 1,440 | $ | 21,669 | (93.4) | %
+Diluted Earnings Per Share | $ | 0.03 | $ | 0.41 | (92.7) | %
+EBITDA (1) | $ | 86,739 | $ | 111,052 | (21.9) | %
+Adjusted EBITDA (1) | $ | 85,967 | $ | 134,517 | (36.1) | %
+(1) See reconciliation of non-GAAP measures to the most directly comparable GAAP financial measures included at the end of this release
+Fiscal 2027 First Quarter
+•Net sales of $2.13 billion, Net income attributable to THOR of $1.4 million and EBITDA of $86.7 million for the quarter
+•Resilient North American Towable segment gross profit margin percentage despite volume declines as extensive North American RV initiatives progress
+•Supply segment content per unit (“CPU”) for the twelve months ended October 31, 2026 increased 16.0% compared to the prior-year period
+Elkhart, Indiana, December 8, 2026 – THOR Industries, Inc. (NYSE: THO) today announced financial results for its fiscal 2027 first quarter ended October 31, 2026.
+“As has been widely reported, the retail RV market remained pressured during the first quarter of our fiscal 2027, with macroeconomic uncertainty, rising interest rates and sustained inflationary pressures still impacting purchasing decisions and consumer confidence,” stated Bob Martin, President and Chief Executive Officer. “A difficult quarter was expected given the challenges facing our industry, and we anticipate sustained headwinds in the coming periods. However, we are not simply weathering this cycle; we are actively shaping our position within it. Our key strategic initiatives in both North America and Europe are strengthening THOR to deliver resilient margins and earnings within this environment, simultaneously positioning the Company to outperform the market upon an anticipated, eventual industry inflection.
+“Our consolidated net sales and gross profit margin were pressured in our fiscal 2027 first quarter due to continued difficulties in the retail market alongside rising material costs. However, we are beginning to see resilience in some of our segments as key initiatives take hold, such as enterprise procurement and owned-supplier CPU growth. We view our owned-suppliers as key contributors to our long-term strategy and are reporting them as a separate segment beginning this quarter. We look forward to further communicating the successes and growth of our Supply segment as we implement numerous strategic initiatives to strengthen THOR and its earnings profile,” stated Martin.
+“We continue to manage production closely against global independent dealer inventory levels as dealers remain cautious entering the winter months,” added Todd Woelfer, Senior Vice President and Chief Operating Officer. “Global independent dealer inventories have declined 8.8% as of October 31, 2026 compared to October 31, 2025. We have aligned our production footprint with current market conditions, but still retain our ability to ramp up production when the retail market stabilizes and dealer ordering patterns improve. During the quarter, we chose to price our units in a manner that supported our independent dealer partners in a difficult retail environment. The consequence of that choice is visible in our gross profit margin percentage. While the market outlook remains difficult to predict, we are confident in our market share growth strategy. Both the North American Motorized and European segments gained market share in otherwise declining markets. For the nine months ended September 30, 2026, the North American Motorized segment increased its market share by 140 basis points compared to the prior-year period while the European segment increased its market share by 57 basis points compared to the prior-year period. Despite the challenged North American RV market, our Supply segment also realized growth with a 16.0% increase in CPU for the twelve months ended October 31, 2026 compared to the prior-year twelve-month period.
+“The key market share challenge in front of us centers on rebuilding aspects of our North American Towable market share. This is a focus of our strategic initiatives and the unified North American RV operations. While some market share loss was due to new industry entrants and necessary product refreshes, we also willingly ceded less profitable market share due to planned brand rationalization. Over the course of our fiscal 2027, we anticipate that our decision to rationalize brands that underperformed on gross profit margins will result in a final phase of moderate market share loss before we begin the process of regaining market share. The moderate market share losses that we expect to experience in our fiscal 2027 are intentional. As we work to strengthen our earnings profile in this prolonged down cycle, we are choosing to be disciplined with the gross profit margins we pursue. Our focus is on strong brands that benefit our independent dealers and resonate with consumers while driving profitable contributions to our earnings,” concluded Woelfer.
+“Our financial performance in the fiscal 2027 first quarter was not unexpected and reflects a continuation of a difficult market and the implementation phase of our extensive North American RV operational changes,” commented Colleen Zuhl, Senior Vice President and Chief Financial Officer. “Our ongoing restructuring efforts are driving the Company forward as we navigate the seasonally lower periods of our fiscal year and expected headwinds in our fiscal 2027 second quarter. For the fiscal 2027 first quarter, we improved our selling, general and administrative costs as a percentage of net sales, as the $40.5 million, or 15.9%, decline compared to the prior-year period outpaced the 11.0% decrease in net sales over the same period. We are making productive use of this seasonally lower period to pursue the numerous opportunities a unified North American RV group can provide to the earnings potential of our Company. All of this is possible due to our strong balance sheet that we prudently manage to weather difficult markets and provide us stability when implementing operational changes and evaluating growth opportunities. We ended the fiscal 2027 first quarter with approximately $408.1 million of cash and approximately $1.29 billion of total liquidity. We are well positioned to realize our internal initiatives while pursuing the ample external opportunities available to us,” concluded Zuhl.
+2
+First Quarter Financial Results
+THOR’s consolidated results were primarily driven by the results of its individual reportable segments as noted below.
+Segment Results
+North American Towable RVs
+($ in thousands) | Three Months Ended October 31, | Change
+2026 | 2025
+Net Sales | $ | 783,068 | $ | 897,090 | (12.7) | %
+Unit Shipments | 24,246 | 25,807 | (6.0) | %
+Gross Profit | $ | 99,718 | $ | 118,995 | (16.2) | %
+Gross Profit Margin % | 12.7% | 13.3% | (60) bps
+Income Before Income Taxes | $ | 48,457 | $ | 46,471 | 4.3 | %
+As of October 31, | Change
+($ in thousands) | 2026 | 2025
+Order Backlog | $ | 787,709 | $ | 656,002 | 20.1 | %
+•North American Towable net sales declined 12.7% in our fiscal 2027 first quarter compared to the prior-year period. Sales mix contributed to the net sales decline, as overall unit shipments declined 6.0% while fifth wheel unit shipments were down 24.2%. The gross profit margin percentage in the first quarter of fiscal 2027 declined by 60 basis points compared to the prior-year period, primarily due to an unfavorable product mix and a higher overhead cost percentage due to the lower sales volume. Income before income taxes included gains on sales of fixed assets for the three months ended October 31, 2026 and October 31, 2025 of $6.2 million and $3.6 million, respectively.
+3
+North American Motorized RVs
+($ in thousands) | Three Months Ended October 31, | Change
+2026 | 2025
+Net Sales | $ | 568,824 | $ | 661,096 | (14.0) | %
+Unit Shipments | 4,098 | 4,950 | (17.2) | %
+Gross Profit | $ | 51,413 | $ | 71,622 | (28.2) | %
+Gross Profit Margin % | 9.0% | 10.8% | (180) bps
+Income Before Income Taxes | $ | 17,751 | $ | 33,149 | (46.5) | %
+As of October 31, | Change
+($ in thousands) | 2026 | 2025
+Order Backlog | $ | 734,298 | $ | 1,276,523 | (42.5) | %
+•Net sales for the North American Motorized segment decreased 14.0% in the first quarter of fiscal 2027 compared to the prior-year period due to a 17.2% decrease in unit shipments that was partially offset by a 3.2% increase in the overall net price per unit as mix within our Class A and Class C products improved. The gross profit margin percentage declined 180 basis points compared to the prior-year period due to the increase in the overhead cost percentage as a result of the lower sales volume and nominal increases in both the labor and warranty cost percentages.
+European RVs
+($ in thousands) | Three Months Ended October 31, | Change
+2026 | 2025
+Net Sales | $ | 611,338 | $ | 655,479 | (6.7) | %
+Unit Shipments | 8,438 | 8,723 | (3.3) | %
+Gross Profit | $ | 60,522 | $ | 77,814 | (22.2) | %
+Gross Profit Margin % | 9.9% | 11.9% | (200) bps
+Loss Before Income Taxes | $ | (25,639) | $ | (26,638) | 3.8 | %
+As of October 31, | Change
+($ in thousands) | 2026 | 2025
+Order Backlog | $ | 1,908,672 | $ | 1,930,463 | (1.1) | %
+•European RV net sales for the first quarter of fiscal 2027 decreased 6.7% compared to the prior-year period, driven by the combined impact of a 3.3% decrease in unit shipments and a 3.4% decrease in the overall net price per unit, of which 2.3% was due to unfavorable changes in foreign currency exchange rates. The gross profit margin percentage declined 200 basis points compared to the prior-year period primarily due to an increase in the material cost percentage and a slight increase in the warranty cost percentage. Loss before income taxes included restructuring costs of $6.9 million for the three months ended October 31, 2025.
+4
+Supply
+($ in thousands) | Three Months Ended October 31, | Change
+2026 | 2025
+Net Sales | $ | 240,663 | $ | 259,056 | (7.1) | %
+Gross Profit | $ | 37,587 | $ | 53,398 | (29.6) | %
+Gross Profit Margin % | 15.6% | 20.6% | (500) bps
+Income Before Income Taxes | $ | 3,791 | $ | 23,539 | (83.9) | %
+Twelve Months Ended October 31, | Change
+2026 | 2025
+Average Content per North American Industry RV (1) (in dollars): | $ | 2,343 | $ | 2,019 | 16.0 | %
+(1) The average content per North American Industry RV is calculated based on Supply segment net sales to North American Industry RV manufacturers for the twelve months ended October 31, divided by industry-wide wholesale shipments, as reported by the RVIA, for the same period.
+•Supply net sales for the first quarter of fiscal 2027 decreased 7.1% compared to the prior-year period while North American RV industry wholesale unit shipments declined 16.5%. Expanded product offerings and deepened RV manufacturer relationships partially offset the impact of the industry shipment decline. The gross profit margin percentage declined 500 basis points compared to the prior-year period primarily due to an increased material cost percentage caused by recently declining market metal prices resulting in lower market-driven selling prices in the current-year quarter relative to the higher market-driven metal costs incurred when the related inventory was purchased.
+5
+Fiscal 2027 Guidance
+“At the end of our fiscal 2026, there was a significant amount of uncertainty regarding the trajectory of our industry and the retail market. We were also in the early phases of evaluating the magnitude of the benefits that our unified North American RV operations would generate and when those benefits would impact our financial results,” stated Martin. “Since then, we have gained a clearer view of retail market trends and persistent macroeconomic headwinds. We have also used this time to gauge dealer sentiment at trade shows and worked closely with our North American RV leadership to quantify and outline key earnings improvement initiatives. We are encouraged by the earnings improvement opportunities identified by our leadership teams and their potential impact on THOR’s future results. While the long-term trajectory of the Company is a story of growth, it is undeniable that the trajectory of the macro environment and its impact on retail and wholesale volumes will pressure near-term results.”
+“In light of a challenged retail environment that has weakened further during our fiscal 2027 first quarter, we believe it is prudent to be conservative in our outlook and financial guidance for the full year fiscal 2027,” commented Woelfer. “Our guidance assumes current retail conditions adjusted for seasonality will persist throughout the fiscal year and also includes earnings improvement from our strategic initiatives that will help mitigate the impacts of a difficult retail market. Our guided earnings range is necessarily broad, reflecting the elevated global macroeconomic uncertainty and the resulting RV industry-specific ramifications, both of which have worsened since the start of our fiscal 2027. As we have experienced in the recent past, we anticipate the majority of our forecasted earnings will be realized in the second half of our fiscal year. If the various pressures the industry is currently facing begin to subside in conjunction with the spring selling season, there is upside to our forecasted financial performance given our current conservative assumption of the continuation of these pressures,” concluded Woelfer.
+For fiscal 2027, the Company’s full-year financial guidance includes:
+•Consolidated net sales in the range of $8.5 billion to $9.0 billion
+•Diluted earnings per share in the range of $2.00 to $3.00
+•Guidance assumes calendar year 2027 North American industry retail unit sales of approximately 270,000 units
+•Includes cost and earnings improvements associated with restructuring activities and strategic initiatives, including those related to the North American RV operational realignment
+•Assumes a normalized effective tax rate of 24% to 26% before consideration of any discrete tax items
+“A challenged retail environment is not something that we can control,” commented Martin. “It does, however, intently focus our teams on improving and strengthening the things we can control. While our internal priority is to execute on the opportunities available to us through our strategic initiatives and North American RV reorganization, we are acutely aware of our responsibility to deliver for our customers as it pertains to affordability and an unrivaled recreational experience. Delivering on these objectives is a win for the Company, our customers and our shareholders,” concluded Martin.
+6
+Supplemental Earnings Release Materials
+THOR Industries has provided a comprehensive question and answer document, as well as a PowerPoint presentation, relating to its quarterly results and other topics.
+To view these materials, go to http://ir.thorindustries.com.
+About THOR Industries, Inc.
+THOR Industries is the sole owner of operating companies which, combined, represent the world’s largest manufacturer of recreational vehicles.
+For more information on the Company and its products, please go to www.thorindustries.com.
+7
+Forward-Looking Statements
+This release includes certain statements that are “forward-looking” statements within the meaning of the U.S. Private Securities Litigation Reform Act of 1995, Section 27A of the Securities Act of 1933, as amended, and Section 21E of the Securities Exchange Act of 1934, as amended. These forward-looking statements are made based on management’s current expectations and beliefs regarding future and anticipated developments and their effects upon THOR and inherently involve uncertainties and risks. These forward-looking statements are not a guarantee of future performance and actual results may differ materially from our expectations. Factors which could cause materially different results include, among others: the impact of inflation on the cost of our products as well as on general consumer demand; the level of consumer confidence, consumer disposable income and discretionary consumer spending, including the impact of broader economic uncertainty on consumer purchasing decisions; the effect of raw material and commodity price fluctuations, including the impact of tariffs, and/or raw material, commodity or chassis supply constraints; the impact of war, military conflict, terrorism and other geopolitical events on THOR, our suppliers and other vendors, our independent dealers, our retail customers or the broader global economy; the impact of cyber-attacks, including state-sponsored or ransomware attacks, and other cybersecurity incidents affecting THOR, our suppliers, vendors or other third-party service providers, our independent dealers, or the broader interconnected economy, and any resulting disruption to our operations or supply chain; the impact of sudden or significant adverse changes in the cost and/or availability of energy or fuel, including those caused by geopolitical events, on our costs of operation, on raw material prices, on our suppliers, on our independent dealers or retail customers; the dependence on a small group of suppliers for certain components used in production, including chassis, and the effect on us of supplier consolidation, the loss of or financial difficulty at a key supplier, or changes in the pricing, terms or availability of components from these suppliers; interest rates and interest rate fluctuations and their potential impact on the general economy and, specifically, on our independent dealers and consumers and our profitability; the ability to ramp production up or down quickly in response to rapid changes in demand or market share while also managing associated costs, including labor-related costs and production capacity costs; the level and magnitude of warranty and recall claims incurred; the ability of our suppliers to financially support any defects in their products; the financial health of our independent dealers and their ability to successfully manage through various economic conditions; the level of retail demand for our products, including the duration of the current period of reduced industry demand and the timing and extent of any recovery; legislative, trade, regulatory and tax law and/or policy developments, including changes in tariffs and other trade restrictions, and their potential impact on our operations, independent dealers, retail customers and suppliers; the costs of compliance with governmental regulation; the impact of product liability claims and other current or future litigation, and of regulatory audits, inquiries or investigations, including the outcome of, and costs of defending or resolving, such matters; public perception of and the costs related to environmental, social and governance matters, and our ability to meet any commitments we have made with respect to such matters; legal and compliance issues including those that may arise in conjunction with recently completed transactions; the ability to realize anticipated benefits of strategic initiatives, including realignments or other reorganizational actions, and the timing and amount of any related cost savings and charges; the impact of exchange rate fluctuations; the impact of the availability and affordability of financing for our independent dealers and retail consumers, including restrictive lending practices, and the resulting impact on our operating results; management changes; the success of new and existing products and services, and our ability to generate acceptable returns on our investments in innovation-related initiatives; the ability to maintain strong brands and develop innovative products that meet consumer demands; changes in consumer preferences; the cyclical and seasonal nature of our business; the risks associated with acquisitions, including: the pace and successful closing of an acquisition, the integration and financial impact thereof, the level of achievement of anticipated operating synergies from acquisitions, the potential for unknown or understated liabilities related to acquisitions, the potential loss of existing customers of acquisitions and our ability to retain key management personnel of acquired companies; a shortage of skilled personnel for production; increasing labor costs and related employee benefits costs to attract and retain production personnel, particularly in times of high demand; the loss or reduction of sales to key independent dealers, consolidation among our independent dealers and stocking level decisions of our independent dealers, including the extent to which our independent dealers maintain inventory levels below historical levels; disruption of the delivery of units to independent dealers or the disruption of delivery of raw materials, including chassis, to our facilities; our product pricing decisions, including the extent to which we are able or elect to pass along cost increases to our independent dealers and retail consumers; increasing costs for freight and transportation, and disruption to global shipping routes; the ability to maintain compliance with data privacy, data protection and data governance requirements; asset impairment charges, including impairment of goodwill and trade names; competition; the impact of losses under repurchase agreements; the impact of the strength of the U.S. dollar on international demand for products priced in U.S. dollars; general economic, market, public health and political conditions in the various countries in which our products are produced and/or sold; the impact of adverse weather conditions and/or weather-related events; the impact of changing emissions and other related climate change regulations in the various jurisdictions in which our products are produced, used and/or sold; the accuracy of the assumptions underlying our expectations for fiscal 2027; changes to our investment and capital allocation strategies or other facets of our strategic plan; and changes in market liquidity conditions, credit ratings and other factors that may impact our access to future funding and the cost of debt.
+These and other risks and uncertainties are discussed more fully in our Quarterly Report on Form 10-Q for the quarter ended October 31, 2026 and in Part I, Item 1A of our Annual Report on Form 10-K for the year ended July 31, 2026.
+We disclaim any obligation or undertaking to disseminate any updates or revisions to any forward-looking statements contained in this release or to reflect any change in our expectations after the date hereof or any change in events, conditions or circumstances on which any statement is based, except as required by law or the rules of the New York Stock Exchange.
+8
+THOR INDUSTRIES, INC. AND SUBSIDIARIES
+CONDENSED CONSOLIDATED STATEMENTS OF INCOME
+FOR THE THREE MONTHS ENDED OCTOBER 31, 2026 AND 2025
+($000’s except share and per share data) (Unaudited)
+Three Months Ended October 31,
+2026 | % Net Sales (1) | 2025 | % Net Sales (1)
+Net sales | $ | 2,125,905 | $ | 2,389,123
+Gross profit | $ | 249,300 | 11.7% | $ | 320,974 | 13.4%
+Selling, general and administrative expenses | 213,579 | 10.0% | 254,030 | 10.6%
+Amortization of intangible assets | 28,226 | 1.3% | 27,928 | 1.2%
+Interest expense, net | 9,149 | 0.4% | 9,017 | 0.4%
+Other income, net | 11,121 | 0.5% | 2,489 | 0.1%
+Income before income taxes | 9,467 | 0.4% | 32,488 | 1.4%
+Income tax provision | 7,298 | 0.3% | 9,319 | 0.4%
+Net income | 2,169 | 0.1% | 23,169 | 1.0%
+Less: Net income (loss) attributable to non-controlling interests | 729 | —% | 1,500 | 0.1%
+Net income attributable to THOR Industries, Inc. | $ | 1,440 | 0.1% | $ | 21,669 | 0.9%
+Earnings per common share:
+Basic | $ | 0.03 | $ | 0.41
+Diluted | $ | 0.03 | $ | 0.41
+Weighted-average common shares outstanding:
+Basic | 51,655,863 | 52,690,083
+Diluted | 51,829,968 | 52,975,577
+(1) Percentages may not add due to rounding differences
+SUMMARY CONDENSED CONSOLIDATED BALANCE SHEETS ($000’s) (Unaudited)
+October 31, 2026 | July 31, 2026 | October 31, 2026 | July 31, 2026
+Cash and cash equivalents | $ | 408,120 | $ | 481,988 | Current liabilities | $ | 1,448,149 | $ | 1,550,104
+Accounts receivable, net | 644,288 | 700,896 | Long-term debt, net | 856,178 | 865,145
+Inventories, net | 1,489,641 | 1,423,117 | Other long-term liabilities | 275,798 | 280,925
+Prepaid income taxes, expenses and other | 104,607 | 133,934 | Stockholders’ equity | 4,188,541 | 4,259,981
+Total current assets | 2,646,656 | 2,739,935
+Property, plant & equipment, net | 1,277,466 | 1,309,504
+Goodwill | 1,888,907 | 1,916,330
+Amortizable intangible assets, net | 649,652 | 684,494
+Equity investments and other, net | 305,985 | 305,892
+Total | $ | 6,768,666 | $ | 6,956,155 | $ | 6,768,666 | $ | 6,956,155
+9
+Non-GAAP Reconciliations
+The following table reconciles consolidated net income to consolidated EBITDA and Adjusted EBITDA:
+EBITDA Reconciliations
+($ in thousands)
+Three Months Ended October 31,
+2026 | 2025
+Net income (GAAP) | $ | 2,169 | $ | 23,169
+Add back:
+Interest expense | 11,555 | 12,529
+Income tax provision | 7,298 | 9,319
+Depreciation and amortization of intangible assets | 65,717 | 66,035
+EBITDA (Non-GAAP) | $ | 86,739 | $ | 111,052
+Add back:
+Stock-based compensation expense | 8,544 | 10,950
+Change in LIFO reserve, net | (700) | —
+Non-cash foreign currency loss (gain) | (1,277) | 3,510
+Investment-related loss (gain) (1) | (163) | 425
+Weather-related loss | 1,078 | —
+Strategic initiatives | 2,283 | 15,050
+Other gains, including gains on sales of PP&E | (10,537) | (6,470)
+Adjusted EBITDA (Non-GAAP) | $ | 85,967 | $ | 134,517
+(1) Includes equity method investment income and losses
+EBITDA and Adjusted EBITDA are non-GAAP performance measures included to illustrate and improve comparability of the Company's results from period to period, particularly in periods with unusual or one-time items. EBITDA is defined as net income before interest expense, income tax provision and depreciation and amortization. The EBITDA definition was revised in the fiscal 2027 first quarter to exclude gross interest expense rather than net interest expense. This revision was applied to all comparative periods. Adjusted EBITDA reflects adjustments to EBITDA to identify items that, in management’s judgment, significantly affect the assessment of earnings results between periods. The Company considers these non-GAAP measures in evaluating and managing the Company's operations and believes that discussion of results adjusted for these items is meaningful to investors because it provides a useful analysis of ongoing underlying operating trends. The adjusted measures are not in accordance with, nor are they a substitute for, GAAP measures, and they may not be comparable to similarly titled measures used by other companies.
+10
+THOR Investor Relations Contact:
+Daniel Martin
+Director of Investor Relations & International Finance
+investors@thorindustries.com
+(574) 970-7460
+11
