@@ -2575,5 +2575,134 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/866787/000117184326007951/exh_991.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/866787/000117184326007951/0001171843-26-007951-index.htm",
     "saved_at": "2026-12-10T06:07:28+08:00"
+  },
+  {
+    "cik": "914122",
+    "company": "Perma-Pipe International Holdings, Inc.",
+    "accession": "0001437749-26-039193",
+    "release_date": "2026-12-09",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 71.348,
+        "unit": "USD millions",
+        "quote": "Net sales | $ | 71,348"
+      },
+      "operating_income": {
+        "value": 12.38,
+        "unit": "USD millions",
+        "quote": "Income from operations | 12,380"
+      },
+      "net_income": {
+        "value": 7.498,
+        "unit": "USD millions",
+        "quote": "Net income attributable to common stock | $ | 7,498"
+      },
+      "diluted_eps": {
+        "value": 0.91,
+        "unit": "USD per share",
+        "quote": "Diluted | $ | 0.91"
+      }
+    },
+    "guidance": null,
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The CEO says net sales grew 17% to $71.3 million, with both MENA and North America contributing.",
+        "quote": "Net sales grew 17% to $71.3 million; gross profit rose to $22.9 million; and net income attributable to common stock increased 19% to $7.5 million."
+      },
+      {
+        "id": "M2",
+        "topic": "costs",
+        "claim": "The CEO says the company absorbed higher input and logistics costs on fixed-price contracts awarded earlier in the year.",
+        "quote": "Importantly, we achieved these results while absorbing higher input and logistics costs on fixed-price contracts awarded earlier in the year."
+      },
+      {
+        "id": "M3",
+        "topic": "outlook",
+        "claim": "The CEO expects to bring the India joint venture into operation in fiscal 2027 and to advance expansions in Texas and Saudi Arabia.",
+        "quote": "In fiscal 2027, we expect to bring our India joint venture into operation and advance our expansions in Texas and Saudi Arabia."
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO speaks of broad-based growth and expansion, while noting higher input and logistics costs on fixed-price contracts."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/914122-0001437749-26-039193.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/914122/000143774926039193/ex_1016139.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/914122/000143774926039193/0001437749-26-039193-index.htm",
+    "saved_at": "2026-12-11T06:10:57+08:00"
+  },
+  {
+    "cik": "1730168",
+    "company": "Broadcom Inc.",
+    "accession": "0001730168-26-000089",
+    "release_date": "2026-12-09",
+    "period_end": "2026-11-01",
+    "period_label": "quarter ended 1 November 2026",
+    "figures": {
+      "revenue": {
+        "value": 35442,
+        "unit": "USD millions",
+        "quote": "Revenue | $ | 35,442 | $ | 29,591"
+      },
+      "operating_income": {
+        "value": 19436,
+        "unit": "USD millions",
+        "quote": "Operating income | 19,436 | 15,955 | 7,508"
+      },
+      "net_income": {
+        "value": 15719,
+        "unit": "USD millions",
+        "quote": "Net income | $ | 15,719 | $ | 13,088 | $ | 8,518"
+      },
+      "diluted_eps": {
+        "value": 3.22,
+        "unit": "USD per share",
+        "quote": "Diluted | $ | 3.22 | $ | 2.68"
+      }
+    },
+    "guidance": {
+      "text": "Broadcom expects revenue of approximately $38.7 billion for the first quarter of fiscal 2027, ending 31 January 2027.",
+      "quote": "First quarter revenue guidance of approximately $38.7 billion;"
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The CEO says AI semiconductor revenue was $22.3 billion in Q4, up 245% year on year.",
+        "quote": "In Q4, AI semiconductor revenue of $22.3 billion increased 245% year-over-year,"
+      },
+      {
+        "id": "M2",
+        "topic": "profit",
+        "claim": "The CFO says Q4 revenue and operating profit were records, with revenue up 97% to $35.4 billion.",
+        "quote": "Broadcom achieved record revenue and operating profit in Q4. Consolidated revenue grew 97% year-over-year to $35.4 billion, and non-GAAP EPS grew 100% year-over-year to $3.91,"
+      },
+      {
+        "id": "M3",
+        "topic": "outlook",
+        "claim": "The CFO expects Q1 2027 revenue of $38.7 billion, up 100%, and a non-GAAP operating margin held at 66%.",
+        "quote": "We expect Q1 2027 consolidated revenue of $38.7 billion, an increase of 100% year-over-year, and we expect to maintain our non-GAAP operating margin at 66%."
+      },
+      {
+        "id": "M4",
+        "topic": "outlook",
+        "claim": "The CEO expects AI semiconductor revenue of $26.0 billion in Q1 2027.",
+        "quote": "The robust growth continues in Q1 2027, and we expect AI semiconductor revenue of $26.0 billion."
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO calls the AI business fundamentals strong and the growth robust; the CFO cites record revenue and operating profit."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1730168-0001730168-26-000089.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/0001730168-26-000089-index.htm",
+    "saved_at": "2026-12-11T06:10:57+08:00"
   }
 ]
