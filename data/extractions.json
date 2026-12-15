@@ -2892,5 +2892,123 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/6207/000110465926136577/tm2631664d1_ex99-1.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/6207/000110465926136577/0001104659-26-136577-index.htm",
     "saved_at": "2026-12-13T06:10:51+08:00"
+  },
+  {
+    "cik": "811830",
+    "company": "Santander Holdings USA, Inc.",
+    "accession": "0000811830-26-000061",
+    "release_date": "2026-12-14",
+    "period_end": "2026-09-30",
+    "period_label": "quarter ended 30 September 2026",
+    "figures": {
+      "revenue": {
+        "value": 2589,
+        "unit": "USD millions",
+        "quote": "Net revenue 2,589 2,327 2,299 2,353 2,393"
+      },
+      "operating_income": null,
+      "net_income": {
+        "value": 245,
+        "unit": "USD millions",
+        "quote": "Net income / (loss) 245 585 414 325 456"
+      },
+      "diluted_eps": null
+    },
+    "guidance": null,
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The company says net interest income and margin performed strongly, driven by loan growth and the Webster acquisition.",
+        "quote": "Strong NII and NIM performance driven by loan growth and the Webster acquisition"
+      },
+      {
+        "id": "M2",
+        "topic": "profit",
+        "claim": "The company says net income fell by double digits because higher expenses, credit losses and lower non-interest income outweighed revenue growth.",
+        "quote": "Double -digit decline in net income due to a combination of higher operating expenses, credit loss expense and lower non -interest income, offsetting the growth in revenue"
+      },
+      {
+        "id": "M3",
+        "topic": "costs",
+        "claim": "The company says higher compensation and benefits costs came mainly from the Webster acquisition.",
+        "quote": "Higher compensation & benefits was primarily attributable to the acquisition of Webster, which added employees and other related costs"
+      }
+    ],
+    "tone": {
+      "label": "balanced",
+      "reason": "The presentation calls NII and NIM performance strong but also states a double-digit decline in net income from higher expenses and credit losses."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/811830-0000811830-26-000061.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/811830/000081183026000061/a3q26shusafixedincomepre.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/811830/000081183026000061/0000811830-26-000061-index.htm",
+    "saved_at": "2026-12-16T06:10:52+08:00"
+  },
+  {
+    "cik": "935419",
+    "company": "RCI HOSPITALITY HOLDINGS, INC.",
+    "accession": "0001628280-26-078908",
+    "release_date": "2026-12-14",
+    "period_end": "2026-09-30",
+    "period_label": "quarter ended 30 September 2026",
+    "figures": {
+      "revenue": {
+        "value": 71.409,
+        "unit": "USD millions",
+        "quote": "Total revenues | 71,409"
+      },
+      "operating_income": {
+        "value": 4.034,
+        "unit": "USD millions",
+        "quote": "Income (loss) from operations | 4,034"
+      },
+      "net_income": {
+        "value": 0.857,
+        "unit": "USD millions",
+        "quote": "Net income (loss) attributable to RCIHH common shareholders | $ | 857"
+      },
+      "diluted_eps": {
+        "value": 0.11,
+        "unit": "USD per share",
+        "quote": "GAAP diluted earnings (loss) per share | $ | 0.11"
+      }
+    },
+    "guidance": null,
+    "management": [
+      {
+        "id": "M1",
+        "topic": "profit",
+        "claim": "The interim CEO says sales, EPS, net income and adjusted EBITDA were all higher than a year earlier.",
+        "quote": "We reported higher sales, EPS, non-GAAP EPS, net income attributable to RCIHH common stockholders, and adjusted EBITDA, including adjusted EBITDA as a percentage of revenues."
+      },
+      {
+        "id": "M2",
+        "topic": "revenue",
+        "claim": "The interim CEO says same-store sales rose 12.1% at Bombshells and fell 2.7% at Nightclubs, despite a difficult economy.",
+        "quote": "despite challenging macroeconomic conditions, 4Q26 same-store sales increased 12.1% at Bombshells and declined just 2.7% at Nightclubs."
+      },
+      {
+        "id": "M3",
+        "topic": "other",
+        "claim": "The interim CEO says the company used cash to pay down $7.2 million of debt instead of buying back shares.",
+        "quote": "Instead of buying back shares in 4Q26, we used our strong cash position to reduce debt, paying down $7.2 million, to $232.9 million, the lowest level since 2Q24"
+      },
+      {
+        "id": "M4",
+        "topic": "other",
+        "claim": "The interim CEO says operating cash flow and free cash flow fell mainly because of timing, with lower accounts payable.",
+        "quote": "Net cash provided by operating activities and free cash flow declined primarily due to timing, specifically lower accounts payable."
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The interim CEO stresses higher sales, EPS and adjusted EBITDA and lower debt, while noting challenging macroeconomic conditions."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/935419-0001628280-26-078908.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/935419/000162828026078908/ex991_pressreleasefor09302.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/935419/000162828026078908/0001628280-26-078908-index.htm",
+    "saved_at": "2026-12-16T06:10:52+08:00"
   }
 ]
