@@ -3010,5 +3010,134 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/935419/000162828026078908/ex991_pressreleasefor09302.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/935419/000162828026078908/0001628280-26-078908-index.htm",
     "saved_at": "2026-12-16T06:10:52+08:00"
+  },
+  {
+    "cik": "108516",
+    "company": "WORTHINGTON ENTERPRISES, INC.",
+    "accession": "0001193125-26-497549",
+    "release_date": "2026-12-15",
+    "period_end": "2026-11-30",
+    "period_label": "quarter ended 30 November 2026",
+    "figures": {
+      "revenue": {
+        "value": 381.061,
+        "unit": "USD millions",
+        "quote": "Net sales | $ | 381,061"
+      },
+      "operating_income": {
+        "value": 20.38,
+        "unit": "USD millions",
+        "quote": "Operating income | 20,380 | 12,264"
+      },
+      "net_income": {
+        "value": 42.563,
+        "unit": "USD millions",
+        "quote": "Net earnings attributable to controlling interest | $ | 42,563 | $ | 27,328"
+      },
+      "diluted_eps": {
+        "value": 0.87,
+        "unit": "USD per share",
+        "quote": "Earnings per share attributable to controlling interest | $ | 0.87 | $ | 0.55"
+      }
+    },
+    "guidance": null,
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The CEO says the company delivered double-digit organic growth and meaningful earnings improvement in the second quarter.",
+        "quote": "We generated double-digit organic growth and meaningful earnings improvement, with adjusted EBITDA increasing by 33%."
+      },
+      {
+        "id": "M2",
+        "topic": "profit",
+        "claim": "The CEO credits sales growth in both segments, earnings growth in Trade & Specialty Solutions and higher contributions from WAVE and ClarkDietrich.",
+        "quote": "Our results reflect healthy sales growth across both segments, strong earnings growth within Trade & Specialty Solutions and improved contributions from WAVE and ClarkDietrich."
+      },
+      {
+        "id": "M3",
+        "topic": "outlook",
+        "claim": "The CEO sees attractive growth opportunities across the company's end markets, including liquid cooling for data centres.",
+        "quote": "We believe there are attractive growth opportunities across our end markets"
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO says the company \"delivered once again\" and sees attractive growth opportunities, naming no headwind."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/108516-0001193125-26-497549.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/108516/000119312526497549/wor-ex99_1.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/108516/000119312526497549/0001193125-26-497549-index.htm",
+    "saved_at": "2026-12-17T06:10:50+08:00"
+  },
+  {
+    "cik": "46619",
+    "company": "HEICO CORP",
+    "accession": "0000046619-26-000023",
+    "release_date": "2026-12-15",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 1459.144,
+        "unit": "USD millions",
+        "quote": "Net sales | $1,459,144 | $1,209,411"
+      },
+      "operating_income": {
+        "value": 376.949,
+        "unit": "USD millions",
+        "quote": "Operating income | 376,949 | 279,022"
+      },
+      "net_income": {
+        "value": 250.424,
+        "unit": "USD millions",
+        "quote": "Net income attributable to HEICO | $250,424 | $188,296"
+      },
+      "diluted_eps": {
+        "value": 1.77,
+        "unit": "USD per share",
+        "quote": "Diluted | $1.77 | $1.33"
+      }
+    },
+    "guidance": {
+      "text": "For fiscal 2027, HEICO expects net sales growth in both the Flight Support Group and the Electronic Technologies Group, helped by continuing demand and recent acquisitions.",
+      "quote": "Looking ahead to fiscal 2027, we expect net sales growth in both the Flight Support Group and Electronic Technologies Group, supported by continuing demand for the majority of our products and contributions from recent acquisitions."
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "profit",
+        "claim": "The Co-CEOs say the quarter brought record net income, operating income and net sales.",
+        "quote": "HEICO and its Team Members continue to deliver, as we report another outstanding quarter, highlighted by record net income, operating income and net sales."
+      },
+      {
+        "id": "M2",
+        "topic": "margins",
+        "claim": "The Co-CEOs attribute the results to strong organic growth in both segments, acquisitions and a wider consolidated operating margin.",
+        "quote": "Our exceptional performance reflects very strong organic net sales growth in both of our operating segments, contributions from our profitable fiscal 2026 acquisitions and continued expansion of our consolidated operating margin."
+      },
+      {
+        "id": "M3",
+        "topic": "costs",
+        "claim": "Management says lower quarterly operating cash flow includes a one-off $76.5 million plan distribution and more inventory for the backlog.",
+        "quote": "The decrease in cash provided by operating activities is inclusive of a nonrecurring distribution of $76.5 million to a participant under the HEICO Leadership Compensation Plan and an increased investment in inventories to support our growing backlog."
+      },
+      {
+        "id": "M4",
+        "topic": "outlook",
+        "claim": "Management expects net sales growth in both segments in fiscal 2027.",
+        "quote": "Looking ahead to fiscal 2027, we expect net sales growth in both the Flight Support Group and Electronic Technologies Group"
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The Co-CEOs call the quarter \"outstanding\" and \"exceptional\" and expect sales growth in both segments next year."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/46619-0000046619-26-000023.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/46619/000004661926000023/a10312026ex991earningsrele.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/46619/000004661926000023/0000046619-26-000023-index.htm",
+    "saved_at": "2026-12-17T06:10:50+08:00"
   }
 ]
