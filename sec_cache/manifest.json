@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-18T08:25:08+08:00",
+  "fetched_at": "2026-12-18T08:58:57+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
@@ -16,43 +16,43 @@
       "name": "Earnings radar, page 1",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-16&enddt=2026-12-17",
       "ok": true,
-      "detail": "HTTP 200, 25 KB in 723 ms"
+      "detail": "HTTP 200, 25 KB in 514 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 32 ms"
+      "detail": "HTTP 200, 148 KB in 103 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 21 ms"
+      "detail": "HTTP 200, 156 KB in 27 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 55 ms"
+      "detail": "HTTP 200, 153 KB in 25 ms"
     },
     {
       "name": "SCHOLASTIC CORP filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/866729/000086672926000029/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 60 ms"
+      "detail": "HTTP 200, 1 KB in 48 ms"
     },
     {
       "name": "SCHOLASTIC CORP filing index page",
       "url": "https://www.sec.gov/Archives/edgar/data/866729/000086672926000029/0000866729-26-000029-index.htm",
       "ok": true,
-      "detail": "HTTP 200, 10 KB in 27 ms"
+      "detail": "HTTP 200, 10 KB in 66 ms"
     },
     {
       "name": "SCHOLASTIC CORP press release",
       "url": "https://www.sec.gov/Archives/edgar/data/866729/000086672926000029/fy27q2pressrelease.htm",
       "ok": true,
-      "detail": "HTTP 200, 604 KB in 58 ms"
+      "detail": "HTTP 200, 604 KB in 165 ms"
     },
     {
       "name": "JABIL INC filing index",
@@ -64,37 +64,37 @@
       "name": "JABIL INC press release",
       "url": "https://www.sec.gov/Archives/edgar/data/898293/000162828026079456/jbl-20261216ex991.htm",
       "ok": true,
-      "detail": "HTTP 200, 183 KB in 41 ms"
+      "detail": "HTTP 200, 183 KB in 55 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 119 ms"
+      "detail": "HTTP 200, 3,175 KB in 72 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 152 ms"
+      "detail": "HTTP 200, 4,447 KB in 146 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 71 ms"
+      "detail": "HTTP 200, 2,745 KB in 163 ms"
     },
     {
       "name": "SCHOLASTIC CORP company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000866729.json",
       "ok": true,
-      "detail": "HTTP 200, 3,947 KB in 131 ms"
+      "detail": "HTTP 200, 3,947 KB in 30 ms"
     },
     {
       "name": "JABIL INC company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000898293.json",
       "ok": true,
-      "detail": "HTTP 200, 3,854 KB in 61 ms"
+      "detail": "HTTP 200, 3,854 KB in 735 ms"
     },
     {
       "name": "MESA ROYALTY TRUST/TX company facts",
@@ -106,19 +106,19 @@
       "name": "USCB FINANCIAL HOLDINGS, INC. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001901637.json",
       "ok": true,
-      "detail": "HTTP 200, 1,242 KB in 371 ms"
+      "detail": "HTTP 200, 1,242 KB in 201 ms"
     },
     {
       "name": "Remix Therapeutics, Inc. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001787297.json",
       "ok": true,
-      "detail": "HTTP 200, 920 KB in 246 ms"
+      "detail": "HTTP 200, 920 KB in 114 ms"
     },
     {
       "name": "Citius Pharmaceuticals, Inc. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001506251.json",
       "ok": true,
-      "detail": "HTTP 200, 1,570 KB in 198 ms"
+      "detail": "HTTP 200, 1,570 KB in 437 ms"
     },
     {
       "name": "SABINE ROYALTY TRUST company facts",
@@ -130,43 +130,43 @@
       "name": "Oil-Dri Corp of America company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000074046.json",
       "ok": true,
-      "detail": "HTTP 200, 2,531 KB in 429 ms"
+      "detail": "HTTP 200, 2,531 KB in 29 ms"
     },
     {
       "name": "THOR INDUSTRIES INC company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000730263.json",
       "ok": true,
-      "detail": "HTTP 200, 3,450 KB in 53 ms"
+      "detail": "HTTP 200, 3,450 KB in 139 ms"
     },
     {
       "name": "AUTOZONE INC company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000866787.json",
       "ok": true,
-      "detail": "HTTP 200, 3,397 KB in 70 ms"
+      "detail": "HTTP 200, 3,397 KB in 452 ms"
     },
     {
       "name": "Broadcom Inc. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001730168.json",
       "ok": true,
-      "detail": "HTTP 200, 2,379 KB in 219 ms"
+      "detail": "HTTP 200, 2,379 KB in 33 ms"
     },
     {
       "name": "POWERCOMPUTE, INC. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001640384.json",
       "ok": true,
-      "detail": "HTTP 200, 1,629 KB in 555 ms"
+      "detail": "HTTP 200, 1,629 KB in 288 ms"
     },
     {
       "name": "WORTHINGTON ENTERPRISES, INC. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000108516.json",
       "ok": true,
-      "detail": "HTTP 200, 3,975 KB in 595 ms"
+      "detail": "HTTP 200, 3,975 KB in 366 ms"
     },
     {
       "name": "HEICO CORP company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000046619.json",
       "ok": true,
-      "detail": "HTTP 200, 3,763 KB in 1160 ms"
+      "detail": "HTTP 200, 3,763 KB in 158 ms"
     }
   ],
   "files": [
