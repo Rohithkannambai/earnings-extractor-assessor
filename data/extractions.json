@@ -3139,5 +3139,115 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/46619/000004661926000023/a10312026ex991earningsrele.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/46619/000004661926000023/0000046619-26-000023-index.htm",
     "saved_at": "2026-12-17T06:10:50+08:00"
+  },
+  {
+    "cik": "723254",
+    "company": "CINTAS CORP",
+    "accession": "0000723254-26-000052",
+    "release_date": "2026-12-17",
+    "period_end": "2026-11-30",
+    "period_label": "quarter ended 30 November 2026",
+    "figures": {
+      "revenue": {
+        "value": 3066.067,
+        "unit": "USD millions",
+        "quote": "Total revenue | 3,066,067"
+      },
+      "operating_income": {
+        "value": 715.157,
+        "unit": "USD millions",
+        "quote": "Operating income | 715,157"
+      },
+      "net_income": {
+        "value": 549.476,
+        "unit": "USD millions",
+        "quote": "Net income | $ | 549,476"
+      },
+      "diluted_eps": {
+        "value": 1.36,
+        "unit": "USD per share",
+        "quote": "Diluted earnings per share | $ | 1.36"
+      }
+    },
+    "guidance": {
+      "text": "Cintas raised its fiscal 2027 revenue guidance to a range of $12.24 billion to $12.30 billion, from $12.15 billion to $12.27 billion.",
+      "quote": "We are raising our annual revenue expectations from a range of $12.15 billion to $12.27 billion to a range of $12.24 billion to $12.30 billion"
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "profit",
+        "claim": "The CEO says the second quarter delivered record revenue and operating income.",
+        "quote": "Our employee-partners continued to execute at a high level during the second quarter, delivering record revenue and operating income."
+      },
+      {
+        "id": "M2",
+        "topic": "revenue",
+        "claim": "The CEO says organic revenue growth of 9.3% shows that customers respond strongly to what Cintas offers.",
+        "quote": "Organic revenue growth of 9.3% reflects how strongly our value proposition is resonating with our customers."
+      },
+      {
+        "id": "M3",
+        "topic": "margins",
+        "claim": "The release says gross margin rose to 51.2% of revenue, from 50.4% a year earlier.",
+        "quote": "Gross margin as a percent of revenue was 51.2% for the second quarter of fiscal 2027, compared to 50.4% in last year's second quarter, an increase of 80 basis points."
+      },
+      {
+        "id": "M4",
+        "topic": "outlook",
+        "claim": "The CEO says Cintas is raising its adjusted diluted EPS guidance (a non-GAAP measure) for fiscal 2027 to $5.55 to $5.61.",
+        "quote": "we are raising our adjusted diluted EPS expectations from a range of $5.45 to $5.54 to a range of $5.55 to $5.61"
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO cites record revenue and operating income and raises full-year guidance, while noting regulatory action to block the UniFirst deal."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/723254-0000723254-26-000052.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/723254/000072325426000052/ex992026-11x30.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/723254/000072325426000052/0000723254-26-000052-index.htm",
+    "saved_at": "2026-12-23T06:10:49+08:00"
+  },
+  {
+    "cik": "1680581",
+    "company": "Fulcrum Therapeutics, Inc.",
+    "accession": "0001193125-26-503413",
+    "release_date": "2026-12-18",
+    "period_end": "2026-12-14",
+    "period_label": "merger closing announced 14 December 2026 (the release names no results)",
+    "figures": {
+      "revenue": null,
+      "operating_income": null,
+      "net_income": null,
+      "diluted_eps": null
+    },
+    "guidance": {
+      "text": "Slate Medicines, the combined company, expects the private placement, together with existing cash, to fund its operations into 2029.",
+      "quote": "The financing, together with existing cash, is expected to fund operations into 2029 and through multiple anticipated clinical milestones."
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "outlook",
+        "claim": "The CEO says the company has capital expected to fund operations into 2029 and is well positioned to advance its two programmes.",
+        "quote": "With an experienced team, capital expected to fund operations into 2029, and two potentially differentiated programs targeting PACAP/VIP, we believe we are well positioned to advance SLTE-1009 and SLTE-2100 through clinical milestones."
+      },
+      {
+        "id": "M2",
+        "topic": "other",
+        "claim": "The release says Slate completed a $245 million private placement immediately before the merger closed.",
+        "quote": "Immediately prior to the closing of the Merger, Slate completed its previously announced $245 million private placement led by Frazier Life Sciences"
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO calls the closing a defining moment and says the company enters the public markets with momentum and conviction."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1680581-0001193125-26-503413.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1680581/000119312526503413/d189469dex991.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1680581/000119312526503413/0001193125-26-503413-index.htm",
+    "saved_at": "2026-12-23T06:10:49+08:00"
   }
 ]
