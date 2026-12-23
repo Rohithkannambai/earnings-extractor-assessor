@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-23T09:14:26+08:00",
+  "fetched_at": "2026-12-23T09:44:05+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
@@ -16,79 +16,79 @@
       "name": "Earnings radar, page 1",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-21&enddt=2026-12-22",
       "ok": true,
-      "detail": "HTTP 200, 8 KB in 767 ms"
+      "detail": "HTTP 200, 8 KB in 177 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 87 ms"
+      "detail": "HTTP 200, 148 KB in 123 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 55 ms"
+      "detail": "HTTP 200, 156 KB in 23 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 43 ms"
+      "detail": "HTTP 200, 153 KB in 21 ms"
     },
     {
       "name": "AFLAC INC filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/4977/000162828026080871/index.json",
       "ok": true,
-      "detail": "HTTP 200, 2 KB in 98 ms"
+      "detail": "HTTP 200, 2 KB in 70 ms"
     },
     {
       "name": "AFLAC INC press release",
       "url": "https://www.sec.gov/Archives/edgar/data/4977/000162828026080871/ex991-historicalresultsfin.htm",
       "ok": true,
-      "detail": "HTTP 200, 685 KB in 202 ms"
+      "detail": "HTTP 200, 685 KB in 253 ms"
     },
     {
       "name": "PAYCHEX INC filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/723531/000072353126000011/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 62 ms"
+      "detail": "HTTP 200, 1 KB in 60 ms"
     },
     {
       "name": "PAYCHEX INC press release",
       "url": "https://www.sec.gov/Archives/edgar/data/723531/000072353126000011/payx-ex99_1.htm",
       "ok": true,
-      "detail": "HTTP 200, 909 KB in 188 ms"
+      "detail": "HTTP 200, 909 KB in 68 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 130 ms"
+      "detail": "HTTP 200, 3,175 KB in 42 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 84 ms"
+      "detail": "HTTP 200, 4,447 KB in 26 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 77 ms"
+      "detail": "HTTP 200, 2,745 KB in 26 ms"
     },
     {
       "name": "AFLAC INC company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000004977.json",
       "ok": true,
-      "detail": "HTTP 200, 5,252 KB in 193 ms"
+      "detail": "HTTP 200, 5,252 KB in 63 ms"
     },
     {
       "name": "PAYCHEX INC company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000723531.json",
       "ok": true,
-      "detail": "HTTP 200, 3,465 KB in 102 ms"
+      "detail": "HTTP 200, 3,465 KB in 105 ms"
     },
     {
       "name": "MESA ROYALTY TRUST/TX company facts",
@@ -100,19 +100,19 @@
       "name": "USCB FINANCIAL HOLDINGS, INC. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001901637.json",
       "ok": true,
-      "detail": "HTTP 200, 1,242 KB in 225 ms"
+      "detail": "HTTP 200, 1,242 KB in 245 ms"
     },
     {
       "name": "Remix Therapeutics, Inc. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001787297.json",
       "ok": true,
-      "detail": "HTTP 200, 1,003 KB in 174 ms"
+      "detail": "HTTP 200, 1,003 KB in 137 ms"
     },
     {
       "name": "Citius Pharmaceuticals, Inc. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001506251.json",
       "ok": true,
-      "detail": "HTTP 200, 1,570 KB in 1017 ms"
+      "detail": "HTTP 200, 1,570 KB in 429 ms"
     },
     {
       "name": "SABINE ROYALTY TRUST company facts",
@@ -124,25 +124,25 @@
       "name": "POWERCOMPUTE, INC. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001640384.json",
       "ok": true,
-      "detail": "HTTP 200, 1,629 KB in 506 ms"
+      "detail": "HTTP 200, 1,629 KB in 151 ms"
     },
     {
       "name": "WORTHINGTON ENTERPRISES, INC. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000108516.json",
       "ok": true,
-      "detail": "HTTP 200, 3,975 KB in 491 ms"
+      "detail": "HTTP 200, 3,975 KB in 304 ms"
     },
     {
       "name": "CINTAS CORP company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000723254.json",
       "ok": true,
-      "detail": "HTTP 200, 3,412 KB in 483 ms"
+      "detail": "HTTP 200, 3,412 KB in 329 ms"
     },
     {
       "name": "Fulcrum Therapeutics, Inc. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001680581.json",
       "ok": true,
-      "detail": "HTTP 200, 1,110 KB in 623 ms"
+      "detail": "HTTP 200, 1,110 KB in 138 ms"
     }
   ],
   "files": [
