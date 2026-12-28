@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-28T08:55:48+08:00",
+  "fetched_at": "2026-12-28T09:41:05+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
@@ -16,79 +16,79 @@
       "name": "Earnings radar, page 1",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-21&enddt=2026-12-27",
       "ok": true,
-      "detail": "HTTP 200, 16 KB in 720 ms"
+      "detail": "HTTP 200, 16 KB in 486 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 67 ms"
+      "detail": "HTTP 200, 148 KB in 33 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 64 ms"
+      "detail": "HTTP 200, 156 KB in 22 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 53 ms"
+      "detail": "HTTP 200, 153 KB in 20 ms"
     },
     {
       "name": "Serapha Bio, Inc. filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1782303/000119312526507016/index.json",
       "ok": true,
-      "detail": "HTTP 200, 2 KB in 107 ms"
+      "detail": "HTTP 200, 2 KB in 87 ms"
     },
     {
       "name": "Serapha Bio, Inc. press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1782303/000119312526507016/d103009dex991.htm",
       "ok": true,
-      "detail": "HTTP 200, 14 KB in 203 ms"
+      "detail": "HTTP 200, 14 KB in 59 ms"
     },
     {
       "name": "CITIUS ONCOLOGY, INC. filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1851484/000121390026132617/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 70 ms"
+      "detail": "HTTP 200, 1 KB in 40 ms"
     },
     {
       "name": "CITIUS ONCOLOGY, INC. press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1851484/000121390026132617/ea031640401ex99-1.htm",
       "ok": true,
-      "detail": "HTTP 200, 94 KB in 90 ms"
+      "detail": "HTTP 200, 94 KB in 45 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 94 ms"
+      "detail": "HTTP 200, 3,175 KB in 43 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 84 ms"
+      "detail": "HTTP 200, 4,447 KB in 25 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 186 ms"
+      "detail": "HTTP 200, 2,745 KB in 36 ms"
     },
     {
       "name": "Serapha Bio, Inc. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001782303.json",
       "ok": true,
-      "detail": "HTTP 200, 575 KB in 296 ms"
+      "detail": "HTTP 200, 575 KB in 220 ms"
     },
     {
       "name": "CITIUS ONCOLOGY, INC. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001851484.json",
       "ok": true,
-      "detail": "HTTP 200, 395 KB in 146 ms"
+      "detail": "HTTP 200, 395 KB in 111 ms"
     },
     {
       "name": "MESA ROYALTY TRUST/TX company facts",
@@ -100,19 +100,19 @@
       "name": "USCB FINANCIAL HOLDINGS, INC. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001901637.json",
       "ok": true,
-      "detail": "HTTP 200, 1,242 KB in 395 ms"
+      "detail": "HTTP 200, 1,242 KB in 137 ms"
     },
     {
       "name": "Remix Therapeutics, Inc. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001787297.json",
       "ok": true,
-      "detail": "HTTP 200, 1,003 KB in 274 ms"
+      "detail": "HTTP 200, 1,003 KB in 252 ms"
     },
     {
       "name": "Citius Pharmaceuticals, Inc. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001506251.json",
       "ok": true,
-      "detail": "HTTP 200, 1,617 KB in 86 ms"
+      "detail": "HTTP 200, 1,617 KB in 146 ms"
     },
     {
       "name": "SABINE ROYALTY TRUST company facts",
@@ -124,7 +124,7 @@
       "name": "POWERCOMPUTE, INC. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001640384.json",
       "ok": true,
-      "detail": "HTTP 200, 1,629 KB in 269 ms"
+      "detail": "HTTP 200, 1,629 KB in 22 ms"
     },
     {
       "name": "WORTHINGTON ENTERPRISES, INC. company facts",
@@ -136,13 +136,13 @@
       "name": "CINTAS CORP company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000723254.json",
       "ok": true,
-      "detail": "HTTP 200, 3,412 KB in 186 ms"
+      "detail": "HTTP 200, 3,412 KB in 289 ms"
     },
     {
       "name": "Fulcrum Therapeutics, Inc. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001680581.json",
       "ok": true,
-      "detail": "HTTP 200, 1,110 KB in 434 ms"
+      "detail": "HTTP 200, 1,110 KB in 215 ms"
     }
   ],
   "files": [
